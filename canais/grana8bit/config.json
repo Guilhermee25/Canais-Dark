@@ -1,0 +1,38 @@
+{
+  "canal": "Grana 8-Bit",
+  "nicho": "educação financeira e psicologia do consumo para iniciantes (Brasil)",
+  "plataformas": {
+    "youtube": {
+      "handle": "@grana8bit",
+      "platformAccountId": "UC__CwWlZv20POf2RzD7mbNQ",
+      "privacidade": "public",
+      "categoryId": 27
+    }
+  },
+  "plataformas_pausadas": {
+    "instagram": {"handle": "@grana8bit", "platformAccountId": "29217930931221362"},
+    "tiktok": {"handle": "@grana8bit3", "platformAccountId": "_000srHeZVLL-H4yih8dM6vthXqBM2qqPted"}
+  },
+  "ritmo": {
+    "videos_por_dia": 3,
+    "horarios_brasilia": ["07:30", "12:30", "20:30"],
+    "dia_do_ciclo": "domingo"
+  },
+  "estilo": {
+    "visual": "pixel art 8-bit (motor/pixel_render.py + templates.py)",
+    "voz": "pf_dora",
+    "duracao_alvo_segundos": [20, 30],
+    "marca_dagua": "@grana8bit",
+    "titulo": "pergunta ou promessa curta + #Shorts, até 70 caracteres",
+    "tags_base": ["educação financeira", "finanças pessoais", "dinheiro", "pixel art", "shorts"]
+  },
+  "aprendizados": [
+    "Semana 1 (Instagram, 2 vídeos medidos): ~115 views por vídeo; pessoas saem perto dos 10 s. O vídeo mais curto (31 s) segurou 34% contra 21% do de 46 s.",
+    "Entregar a dica antes dos 10 s; gancho com número ou dor na 1ª cena; vídeos de 20 a 30 s."
+  ],
+  "regras_de_conteudo": [
+    "Nunca recomendar investimento específico.",
+    "Citar só estudos e leis reais.",
+    "Evitar % na legenda do vídeo (a fonte pixel desenha como Z): escrever 'por cento'."
+  ]
+}

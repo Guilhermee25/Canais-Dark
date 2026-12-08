@@ -1,0 +1,13 @@
+{
+  "_como_usar": "Fila do Publicador. Cada dia ele envia até 3 itens com aprovado=true e status=pendente, na ordem. Se 'quando' já passou, publica na hora (sem publishAt). Ao enviar, muda status para 'enviado', grava 'url' e 'enviado_em'.",
+  "itens": [
+    {"n": 7,  "titulo": "E se você guardasse R$10 por dia? #Shorts", "postId": "c45cde26-b21b-44f1-9b8a-f93658e16a19", "publicationId": "12f01aa0-08f9-4aa9-bbf7-f7f1f0de7de0", "quando": "2026-12-04T12:00:00-03:00", "aprovado": true, "status": "pendente"},
+    {"n": 8,  "titulo": "Por que você gasta MAIS no cartão (a ciência explica) #Shorts", "postId": "d1ba3fca-58c3-46cd-949d-a79e34223690", "publicationId": "3df76ed8-4b1d-489c-afc3-cd62e2430020", "quando": "2026-12-04T19:30:00-03:00", "aprovado": true, "status": "pendente"},
+    {"n": 9,  "titulo": "Reserva de emergência: quanto guardar? #Shorts", "postId": "395d3d54-1bfa-4bea-8077-7ca1aa574020", "publicationId": "90873037-0c9f-4a74-8f57-7f0c7ec2c7bd", "quando": "2026-12-05T12:00:00-03:00", "aprovado": true, "status": "pendente"},
+    {"n": 10, "titulo": "O truque do \"de R$199 por R$99\" #Shorts", "postId": "0719cccb-a6a9-478b-a994-306f98847056", "publicationId": "c68fd16e-59da-4c70-a044-9edb589ff68f", "quando": "2026-12-05T19:30:00-03:00", "aprovado": true, "status": "pendente"},
+    {"n": 11, "titulo": "Juros compostos: a bola de neve do dinheiro #Shorts", "postId": "8a1fa057-9310-4f32-953d-5a6292db2207", "publicationId": "33db1b58-e08c-4afe-943d-94368903f2ae", "quando": "2026-12-06T12:00:00-03:00", "aprovado": true, "status": "pendente"},
+    {"n": 12, "titulo": "Por que os preços terminam em ,99? #Shorts", "postId": "37b6b1f3-7ee6-4373-ab2f-3afe62230158", "publicationId": "cf58be22-67cf-45c6-a521-0baf5d0fb8f7", "quando": "2026-12-06T19:30:00-03:00", "aprovado": true, "status": "pendente"},
+    {"n": 13, "titulo": "Como não começar janeiro endividado #Shorts", "postId": "f0606a23-b049-44c4-86fd-e8174d565b24", "publicationId": "47eaf6b0-0d5a-4ba1-9eb2-5048f498e2fc", "quando": "2026-12-07T12:00:00-03:00", "aprovado": true, "status": "pendente"},
+    {"n": 14, "titulo": "Efeito Diderot: por que uma compra puxa a outra #Shorts", "postId": "f4aebcd3-ae1d-47d3-81ef-657a74d52717", "publicationId": "be1420fb-a4da-4a33-b6f9-a33a2df17646", "quando": "2026-12-07T19:30:00-03:00", "aprovado": true, "status": "pendente"}
+  ]
+}

@@ -1,0 +1,53 @@
+GRANA 8-BIT — textos dos perfis
+================================
+
+@ (igual nas 3 redes):  grana8bit
+
+------------------------------------------------
+INSTAGRAM
+------------------------------------------------
+Nome (campo "Nome", aparece na busca):
+Grana 8-Bit | Finanças em Pixel
+
+Categoria (conta profissional):
+Criador de conteúdo digital  (ou "Educação")
+
+Bio (máx. 150 caracteres):
+💰 Sua grana explicada em pixel art
+🎮 1 minuto por dia pro seu dinheiro subir de nível
+📚 Educação financeira, não recomendação
+
+------------------------------------------------
+TIKTOK
+------------------------------------------------
+Nome:
+Grana 8-Bit
+
+Bio (máx. 80 caracteres):
+💰 Sua grana explicada em pixel art 🎮 Siga e suba de nível
+
+------------------------------------------------
+YOUTUBE
+------------------------------------------------
+Nome do canal:
+Grana 8-Bit
+
+Identificador (handle):
+@grana8bit
+
+Descrição do canal:
+Dinheiro explicado do jeito mais simples possível: em pixel art e em menos de 1 minuto.
+
+Aqui você entende por que o dinheiro some, como os juros funcionam, os truques que as lojas usam pra você gastar mais e hábitos simples pra guardar dinheiro todo mês.
+
+🎮 Vídeos novos toda semana
+💰 Educação financeira para quem está começando
+
+Aviso: o conteúdo é educativo e não é recomendação de investimento. Os valores mostrados nos vídeos são simulações.
+
+------------------------------------------------
+ARQUIVOS
+------------------------------------------------
+perfil_moeda.png       -> foto de perfil (recomendada: lê melhor em tamanho pequeno)
+perfil_moeda_8bit.png  -> alternativa com a etiqueta "8-BIT"
+banner_youtube.png     -> banner do YouTube (2560x1440, texto dentro da área segura)

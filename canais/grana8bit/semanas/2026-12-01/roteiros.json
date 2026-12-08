@@ -1,0 +1,136 @@
+[
+{"slug":"02_cartao_minimo","title":"Pagar só o mínimo do cartão","caption":"Pagar só o mínimo do cartão parece alívio… até você ver a conta 😬\n\nO resto vai para o rotativo, um dos juros mais caros do Brasil. Desde 2024 a lei limita esses juros a 100% da dívida original, mas ainda assim você pode pagar o DOBRO do que comprou.\n\n✅ Pague a fatura inteira\n✅ Se não der, negocie um parcelamento\n\n💾 Salva pra não esquecer e segue o @grana8bit\n(valores simulados)\n\n#cartaodecredito #educacaofinanceira #dividas #financaspessoais #pixelart",
+ "scenes":[
+ {"id":"s1","type":"char","p":{"g":"f","mood":"sad","props":["card"],"bg":"purple"},"cap":"Pagar só o *mínimo* do cartão parece um [alívio.]"},
+ {"id":"s2","type":"icon","p":{"icon":"card","pill":"ROTATIVO","pc":[200,40,60],"bg":"red"},"cap":"Mas o resto vai para o *rotativo*, um dos juros mais caros do [Brasil.]"},
+ {"id":"s3","type":"count","p":{"from":1000,"to":1140,"label":"DEPOIS DE 1 MÊS","bg":"night","color":[255,90,90]},"cap":"Uma dívida de mil reais pode virar mais de *mil e cem* em um [mês.]"},
+ {"id":"s4","type":"count","p":{"from":1140,"to":1925,"label":"EM 5 MESES","bg":"night","color":[255,90,90]},"cap":"Em cinco meses, quase o [dobro.]"},
+ {"id":"s5","type":"big","p":{"text":"TETO 2X","sub":"LIMITE DA LEI","bg":"gold","color":[255,255,255]},"cap":"Desde dois mil e vinte e quatro, a lei limita esses juros a *cem por cento* da dívida [original.]"},
+ {"id":"s6","type":"brain","p":{"pill":"CUIDADO","bg":"pink"},"cap":"Mesmo assim, você pode pagar o *dobro* do que [comprou.]"},
+ {"id":"s7","type":"list","p":{"items":[["check","PAGUE TUDO"],["x","EVITE O MÍNIMO"],["bulb","NEGOCIE"]],"bg":"green"},"cap":"Pague a fatura inteira. Se não der, *negocie* um parcelamento com juros [menores.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Segue o *Grana 8-Bit* e salva esse vídeo pra não [esquecer.]"}]},
+
+{"slug":"03_decimo_terceiro","title":"O erro do 13º salário","caption":"O 13º caiu… e já tem gente que gastou tudo 🎁💸\n\nJaneiro chega com IPVA, IPTU, material escolar e a fatura do Natal. A ordem certa:\n1️⃣ Quite dívidas com juros altos\n2️⃣ Guarde para as contas de janeiro\n3️⃣ Aproveite o resto sem culpa\n\n👇 Marca aquele amigo que já gastou o 13º inteiro\n\n#decimoterceiro #13salario #educacaofinanceira #dinheiro #pixelart",
+ "scenes":[
+ {"id":"s1","type":"char","p":{"g":"m","mood":"happy","pose":"up","props":["bill"],"bg":"green"},"cap":"O *décimo terceiro* caiu na conta. E [agora?]"},
+ {"id":"s2","type":"list","p":{"items":[["gift","PRESENTES"],["food","CEIA"],["bag","COMPRAS"]],"bg":"purple"},"cap":"Muita gente gasta tudo em presentes, ceia e [compras.]"},
+ {"id":"s3","type":"icon","p":{"icon":"calendar","pill":"JANEIRO","bg":"gray"},"cap":"Mas logo chega *janeiro*, o mês mais apertado do [ano.]"},
+ {"id":"s4","type":"list","p":{"items":[["car","IPVA"],["house","IPTU"],["bag","ESCOLA"],["card","FATURA"]],"bg":"red"},"cap":"IPVA, IPTU, material escolar e a fatura do [Natal.]"},
+ {"id":"s5","type":"icon","p":{"icon":"fire","pill":"DÍVIDAS PRIMEIRO","pc":[200,40,60],"bg":"orange"},"cap":"Primeiro, use uma parte para quitar *dívidas* com juros [altos.]"},
+ {"id":"s6","type":"icon","p":{"icon":"piggy","pill":"RESERVA","pc":[60,160,90],"bg":"sky"},"cap":"Depois, guarde um pedaço para as contas de [janeiro.]"},
+ {"id":"s7","type":"icon","p":{"icon":"gift","pill":"SEM CULPA","bg":"pink"},"cap":"E só então aproveite o resto, *sem* [culpa.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Marca aquele amigo que já gastou o *décimo terceiro* [inteiro.]"}]},
+
+{"slug":"04_parcelado","title":"A armadilha do parcelado sem juros","caption":"“12x sem juros” parece ótimo… mas tem pegadinha 👀\n\n➡️ Muitas lojas dão desconto à vista que some no parcelado\n➡️ O cérebro vê a parcela pequena, não o total\n➡️ Parcela em cima de parcela = salário comprometido\n\n✅ Peça desconto à vista\n✅ Anote todas as parcelas do mês\n\nSegue o @grana8bit 🎮\n\n#parcelado #educacaofinanceira #consumoconsciente #dinheiro #pixelart",
+ "scenes":[
+ {"id":"s1","type":"icon","p":{"icon":"tag","s":3,"pill":"12X SEM JUROS","bg":"orange"},"cap":"Doze vezes *sem juros*. Parece ótimo, [né?]"},
+ {"id":"s2","type":"vs","p":{"left":{"icon":"bill","label":"À VISTA"},"right":{"icon":"card","label":"PARCELADO"},"win":"left","bg":"blue"},"cap":"Muitas lojas dão *desconto* à vista que some no [parcelado.]"},
+ {"id":"s3","type":"brain","p":{"pill":"PARCELA PEQUENA","bg":"pink"},"cap":"E o cérebro vê só a *parcela* pequena, não o [total.]"},
+ {"id":"s4","type":"list","p":{"items":[["phone","CELULAR 12X"],["car","CONSERTO 10X"],["bag","ROUPAS 5X"]],"bg":"purple"},"cap":"Uma parcela aqui, outra ali, e o salário fica [comprometido.]"},
+ {"id":"s5","type":"bars","p":{"items":[["JAN",40,[240,80,100]],["FEV",70,[240,80,100]],["MAR",100,[240,80,100]]],"bg":"night"},"cap":"Cada compra nova *empilha* em cima das [antigas.]"},
+ {"id":"s6","type":"char","p":{"g":"f","mood":"sad","props":["warning"],"bg":"gray"},"cap":"Quando surge um imprevisto, não sobra [nada.]"},
+ {"id":"s7","type":"list","p":{"items":[["check","PEÇA DESCONTO"],["check","ANOTE AS PARCELAS"]],"bg":"green"},"cap":"Peça desconto à vista e *anote* todas as parcelas do [mês.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Segue o *Grana 8-Bit* pra não cair nas armadilhas do [consumo.]"}]},
+
+{"slug":"05_regra_503020","title":"A regra 50-30-20","caption":"Não sabe pra onde vai o seu dinheiro? Testa a regra 50-30-20 📊\n\n🏠 50% necessidades (aluguel, mercado, contas)\n🎉 30% desejos (lazer, delivery, compras)\n🐷 20% futuro (reserva e dívidas)\n\nNão dá agora? Comece com menos e vá ajustando.\n\n💾 Salva e manda pra quem precisa se organizar\n\n#regra503020 #orcamento #educacaofinanceira #financaspessoais #pixelart",
+ "scenes":[
+ {"id":"s1","type":"char","p":{"g":"f","mood":"n","pose":"think","q":true,"bg":"purple"},"cap":"Não sabe para onde vai o seu [dinheiro?]"},
+ {"id":"s2","type":"big","p":{"text":"50 30 20","sub":"A REGRA","bg":"blue","color":[255,230,80]},"cap":"Conheça a regra *cinquenta, trinta,* [vinte.]"},
+ {"id":"s3","type":"bars","p":{"items":[["ESSENCIAL",50,[70,140,240],"50"],["DESEJOS",30,[240,130,60],"30"],["FUTURO",20,[80,220,130],"20"]],"bg":"night"},"cap":"Ela divide a sua renda em três [partes.]"},
+ {"id":"s4","type":"list","p":{"items":[["house","ALUGUEL"],["food","MERCADO"],["bolt","CONTAS"]],"bg":"blue"},"cap":"*Metade* vai para o essencial: aluguel, mercado e [contas.]"},
+ {"id":"s5","type":"list","p":{"items":[["gift","LAZER"],["food","DELIVERY"],["bag","COMPRAS"]],"bg":"orange"},"cap":"Trinta por cento para os *desejos*: lazer, delivery e [compras.]"},
+ {"id":"s6","type":"stack","p":{"label":"FUTURO","bg":"green"},"cap":"E vinte por cento para o *futuro*: reserva e [dívidas.]"},
+ {"id":"s7","type":"icon","p":{"icon":"target","pill":"ADAPTE","bg":"teal"},"cap":"Se não der agora, comece com *menos* e vá [ajustando.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Salva esse vídeo e manda para quem precisa se [organizar.]"}]},
+
+{"slug":"06_doce_caixa","title":"Por que tem doce no caixa","caption":"Já reparou que sempre tem doce do lado do caixa? 🍬 Não é por acaso.\n\nDepois de um monte de decisões no mercado, o cérebro cansa e fica mais fácil cair na compra por impulso. R$ 5 por semana = R$ 260 por ano.\n\n✅ Vá com lista\n✅ Nunca vá ao mercado com fome\n\nSegue o @grana8bit pra mais truques das lojas 🎮\n\n#mercado #compraporimpulso #educacaofinanceira #economia #pixelart",
+ "scenes":[
+ {"id":"s1","type":"icon","p":{"icon":"candy","s":3,"bg":"pink"},"cap":"Já reparou que tem *doce* do lado do [caixa?]"},
+ {"id":"s2","type":"char","p":{"g":"m","mood":"n","props":["cart"],"bg":"teal"},"cap":"Não é por acaso. Enquanto você espera na [fila...]"},
+ {"id":"s3","type":"brain","p":{"pill":"CANSADO","bg":"pink"},"cap":"O seu cérebro já está *cansado* de tomar decisões no [mercado.]"},
+ {"id":"s4","type":"icon","p":{"icon":"candy","n":6,"s":1,"bg":"purple"},"cap":"E fica mais fácil cair na compra por [impulso.]"},
+ {"id":"s5","type":"big","p":{"text":"R$ 5","sub":"TODA SEMANA","bg":"orange"},"cap":"Um docinho de cinco reais por semana parece [nada.]"},
+ {"id":"s6","type":"count","p":{"to":260,"label":"POR ANO","bg":"night"},"cap":"Mas são *duzentos e sessenta* reais por [ano.]"},
+ {"id":"s7","type":"list","p":{"items":[["check","VÁ COM LISTA"],["check","SEM FOME"]],"bg":"green"},"cap":"Vá com lista e *nunca* faça compras com [fome.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Segue o *Grana 8-Bit* pra descobrir mais truques das [lojas.]"}]},
+
+{"slug":"07_dez_reais_dia","title":"E se você guardasse R$10 por dia?","caption":"Só R$ 10 por dia… 🪙\n\n📅 1 mês = R$ 300\n📅 1 ano = R$ 3.650\n📅 5 anos = R$ 18.250\n…e isso sem contar o rendimento!\n\nO segredo não é o valor, é a constância.\n\n💬 Comenta “EU TOPO” se você vai fazer esse desafio\n\n#desafiofinanceiro #guardardinheiro #educacaofinanceira #poupar #pixelart",
+ "scenes":[
+ {"id":"s1","type":"icon","p":{"icon":"coin","s":4,"bg":"gold"},"cap":"E se você guardasse só *dez reais* por [dia?]"},
+ {"id":"s2","type":"count","p":{"to":300,"label":"EM 1 MÊS","bg":"blue"},"cap":"Em um mês, seriam *trezentos* [reais.]"},
+ {"id":"s3","type":"count","p":{"to":3650,"label":"EM 1 ANO","bg":"teal"},"cap":"Em um ano, *três mil, seiscentos e* [cinquenta.]"},
+ {"id":"s4","type":"count","p":{"to":18250,"label":"EM 5 ANOS","bg":"green"},"cap":"Em cinco anos, mais de *dezoito mil* [reais.]"},
+ {"id":"s5","type":"icon","p":{"icon":"chartup","pill":"RENDENDO","pc":[60,160,90],"bg":"night"},"cap":"E isso *sem contar* os juros, se o dinheiro estiver [rendendo.]"},
+ {"id":"s6","type":"list","p":{"items":[["coffee","UM CAFÉ"],["food","UM LANCHE"],["phone","UM APP"]],"bg":"orange"},"cap":"Dez reais é um café, um lanche ou uma [assinatura.]"},
+ {"id":"s7","type":"icon","p":{"icon":"piggy","pill":"CONSTÂNCIA","pc":[60,160,90],"bg":"sky"},"cap":"O segredo não é o valor. É a [constância.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Comenta *eu topo* se você vai fazer esse [desafio.]"}]},
+
+{"slug":"08_cartao_gasta_mais","title":"Por que o cartão faz você gastar mais","caption":"Você gasta mais no cartão — e a ciência explica 🧠💳\n\nPagar em dinheiro “dói”. No cartão, essa dor quase some porque você não vê o dinheiro saindo. Num estudo do MIT, pessoas aceitaram pagar até o dobro pelo mesmo ingresso quando podiam usar cartão.\n\n✅ Acompanhe os gastos no app\n✅ Defina um limite mensal\n\nSegue o @grana8bit 🎮\n\n#cartaodecredito #psicologiafinanceira #educacaofinanceira #dinheiro #pixelart",
+ "scenes":[
+ {"id":"s1","type":"icon","p":{"icon":"card","s":3,"bg":"blue"},"cap":"Você gasta *mais* quando paga no [cartão.]"},
+ {"id":"s2","type":"brain","p":{"pill":"DOR DE PAGAR","bg":"pink"},"cap":"Pagar em dinheiro dói. Os cientistas chamam de *dor* de [pagar.]"},
+ {"id":"s3","type":"vs","p":{"left":{"icon":"bill","label":"DINHEIRO"},"right":{"icon":"card","label":"CARTÃO"},"bg":"purple"},"cap":"No cartão, essa dor quase *some*, porque você não vê o dinheiro [saindo.]"},
+ {"id":"s4","type":"icon","p":{"icon":"people","s":2,"pill":"ESTUDO DO MIT","bg":"teal"},"cap":"Num estudo do *MIT*, pessoas aceitaram pagar até o [dobro]"},
+ {"id":"s5","type":"big","p":{"text":"2X","sub":"PELO MESMO INGRESSO","bg":"red","color":[255,230,80]},"cap":"pelo mesmo ingresso quando podiam usar o [cartão.]"},
+ {"id":"s6","type":"list","p":{"items":[["check","VEJA NO APP"],["check","TENHA UM LIMITE"]],"bg":"green"},"cap":"Acompanhe os gastos no app e defina um *limite* [mensal.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Segue o *Grana 8-Bit* pra entender a mente do seu [bolso.]"}]},
+
+{"slug":"09_reserva_emergencia","title":"Reserva de emergência: quanto guardar","caption":"O carro quebrou e não tem dinheiro guardado? 🚗💥\n\nSem reserva, a saída vira empréstimo ou cartão. O ideal é guardar de 3 a 6 meses do seu custo de vida.\nEx.: gasta R$ 2.000/mês → meta de até R$ 12.000.\n\n✅ Comece pequeno\n✅ Deixe rendendo com liquidez\n✅ Use só em emergências\n\n💬 Você já tem a sua reserva?\n\n#reservadeemergencia #educacaofinanceira #financaspessoais #dinheiro #pixelart",
+ "scenes":[
+ {"id":"s1","type":"char","p":{"g":"m","mood":"sad","props":["car"],"bg":"gray"},"cap":"O carro quebrou e você não tem *nada* [guardado?]"},
+ {"id":"s2","type":"icon","p":{"icon":"fire","pill":"EMPRÉSTIMO","pc":[200,40,60],"bg":"red"},"cap":"Sem reserva, a saída costuma ser *empréstimo* ou [cartão.]"},
+ {"id":"s3","type":"icon","p":{"icon":"piggy","pill":"RESERVA","pc":[60,160,90],"bg":"sky"},"cap":"Por isso existe a *reserva* de [emergência.]"},
+ {"id":"s4","type":"big","p":{"text":"3 A 6","sub":"MESES DE CUSTO DE VIDA","bg":"blue","color":[255,230,80]},"cap":"O ideal é guardar de *três a seis meses* do seu custo de [vida.]"},
+ {"id":"s5","type":"count","p":{"to":12000,"label":"EX: 2 MIL X 6 MESES","bg":"teal"},"cap":"Se você gasta dois mil por mês, a meta seria até *doze mil* [reais.]"},
+ {"id":"s6","type":"list","p":{"items":[["check","COMECE PEQUENO"],["check","DEIXE RENDENDO"],["check","SÓ EMERGÊNCIA"]],"bg":"green"},"cap":"Comece pequeno, deixe *rendendo* e use só em [emergências.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Você já tem a sua reserva? Comenta [aqui.]"}]},
+
+{"slug":"10_ancoragem","title":"O truque do 'de R$199 por R$99'","caption":"“De R$ 199 por R$ 99!” 🏷️ Isso tem nome: efeito ancoragem.\n\nO primeiro preço que você vê vira sua referência, e qualquer valor menor parece pechincha. Às vezes o preço “antigo” nem era real.\n\n✅ Compare preços\n✅ Veja o histórico\n✅ Pergunte: eu preciso disso?\n\nSegue o @grana8bit e não cai mais nessa 🎮\n\n#promocao #ancoragem #educacaofinanceira #consumoconsciente #pixelart",
+ "scenes":[
+ {"id":"s1","type":"icon","p":{"icon":"tag","s":3,"pill":"DE 199 POR 99","bg":"orange"},"cap":"*De* cento e noventa e nove *por* noventa e [nove!]"},
+ {"id":"s2","type":"brain","p":{"pill":"ANCORAGEM","bg":"pink"},"cap":"Isso se chama *efeito* [ancoragem.]"},
+ {"id":"s3","type":"big","p":{"text":"R$ 199","sub":"O PRIMEIRO PREÇO","bg":"red"},"cap":"O primeiro número que você vê vira a sua [referência.]"},
+ {"id":"s4","type":"big","p":{"text":"R$ 99","sub":"PARECE BARATO","bg":"green","color":[255,230,80]},"cap":"Aí qualquer preço menor parece uma [pechincha.]"},
+ {"id":"s5","type":"icon","p":{"icon":"warning","pill":"PREÇO INFLADO","pc":[200,40,60],"bg":"gray"},"cap":"Às vezes, o preço *antigo* nem era [real.]"},
+ {"id":"s6","type":"list","p":{"items":[["check","COMPARE"],["check","VEJA O HISTÓRICO"],["check","PRECISO MESMO?"]],"bg":"teal"},"cap":"Compare preços, veja o *histórico* e pergunte: eu preciso [disso?]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Segue o *Grana 8-Bit* e não cai mais nessa [armadilha.]"}]},
+
+{"slug":"11_juros_compostos","title":"Juros compostos: a bola de neve","caption":"Juros compostos = bola de neve ❄️\n\nVocê ganha juros… e depois ganha juros SOBRE os juros. No começo cresce devagar, depois dispara. O ingrediente mais importante é o tempo.\n\n⚠️ Nas dívidas, a bola de neve é contra você.\n\n✅ Comece cedo ✅ Seja constante ✅ Fuja de dívidas caras\n\n💾 Salva e mostra pra alguém que precisa começar\n\n#juroscompostos #investimentos #educacaofinanceira #dinheiro #pixelart",
+ "scenes":[
+ {"id":"s1","type":"icon","p":{"icon":"snowball","s":3,"bg":"sky"},"cap":"Os *juros compostos* funcionam como uma bola de [neve.]"},
+ {"id":"s2","type":"icon","p":{"icon":"coin","s":4,"pill":"JUROS SOBRE JUROS","pc":[60,160,90],"bg":"gold"},"cap":"Você ganha juros, e depois ganha juros *sobre* os [juros.]"},
+ {"id":"s3","type":"bars","p":{"items":[["5A",10,[80,220,130]],["10A",22,[80,220,130]],["20A",55,[80,220,130]],["30A",140,[255,215,60]]],"bg":"night"},"cap":"No começo cresce devagar. Depois, [dispara.]"},
+ {"id":"s4","type":"stack","p":{"label":"TEMPO","bg":"green"},"cap":"O ingrediente mais importante é o [tempo.]"},
+ {"id":"s5","type":"icon","p":{"icon":"fire","pill":"NAS DÍVIDAS","pc":[200,40,60],"bg":"red"},"cap":"Mas cuidado: nas *dívidas*, a bola de neve é [contra] *você.*"},
+ {"id":"s6","type":"list","p":{"items":[["check","COMECE CEDO"],["check","SEJA CONSTANTE"],["x","DÍVIDAS CARAS"]],"bg":"teal"},"cap":"Comece cedo, seja constante e *fuja* das dívidas [caras.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Salva esse vídeo e mostra pra alguém que precisa [começar.]"}]},
+
+{"slug":"12_noventa_e_nove","title":"Por que os preços terminam em ,99","caption":"Por que quase todo preço termina em ,99? 🤔\n\nO cérebro lê da esquerda pra direita e foca no primeiro número. R$ 9,99 “parece” 9, não 10 — e esse centavo faz as pessoas comprarem mais.\n\n💡 Dica: sempre arredonde o preço pra cima.\n\n💬 Você já tinha reparado nisso?\n\n#marketing #psicologiadoconsumo #educacaofinanceira #curiosidades #pixelart",
+ "scenes":[
+ {"id":"s1","type":"big","p":{"text":"R$ 9,99","bg":"orange","color":[255,230,80]},"cap":"Por que quase todo preço termina em *noventa e* [nove?]"},
+ {"id":"s2","type":"brain","p":{"pill":"PRIMEIRO DÍGITO","bg":"pink"},"cap":"O cérebro lê da esquerda para a direita e foca no *primeiro* [número.]"},
+ {"id":"s3","type":"vs","p":{"left":{"icon":"tag","label":"R$ 9,99"},"right":{"icon":"tag","label":"R$ 10"},"bg":"blue"},"cap":"Nove e noventa e nove parece *nove*, e não [dez.]"},
+ {"id":"s4","type":"icon","p":{"icon":"cart","s":3,"pill":"MAIS VENDAS","bg":"teal"},"cap":"E esse centavo de diferença faz as pessoas comprarem [mais.]"},
+ {"id":"s5","type":"list","p":{"items":[["check","ARREDONDE"],["check","PENSE NO TOTAL"]],"bg":"green"},"cap":"Dica: sempre *arredonde* o preço para [cima.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Você já tinha reparado nisso? Comenta [aqui.]"}]},
+
+{"slug":"13_janeiro","title":"Como não começar janeiro endividado","caption":"Janeiro é o mês mais caro do ano 📅💸\n\nIPVA, IPTU, material escolar e a fatura das festas chegam todos juntos.\n\n✅ Liste as contas\n✅ Separe o valor ainda em dezembro\n✅ Veja o desconto pra pagar à vista\n✅ Defina um limite para os presentes\n\nSegue o @grana8bit pra começar o ano no azul 🎮\n\n#janeiro #ipva #iptu #educacaofinanceira #pixelart",
+ "scenes":[
+ {"id":"s1","type":"icon","p":{"icon":"calendar","s":3,"pill":"JANEIRO","pc":[200,40,60],"bg":"gray"},"cap":"Janeiro é o mês mais *caro* do [ano.]"},
+ {"id":"s2","type":"list","p":{"items":[["car","IPVA"],["house","IPTU"],["bag","ESCOLA"],["card","FATURA"]],"bg":"red"},"cap":"IPVA, IPTU, material escolar e a fatura das [festas.]"},
+ {"id":"s3","type":"char","p":{"g":"f","mood":"sad","props":["card"],"bg":"purple"},"cap":"Tudo chega *junto*, logo depois dos gastos de [Natal.]"},
+ {"id":"s4","type":"icon","p":{"icon":"target","s":3,"pill":"PLANEJE AGORA","bg":"teal"},"cap":"O segredo é se *planejar* ainda em [dezembro.]"},
+ {"id":"s5","type":"list","p":{"items":[["check","LISTE AS CONTAS"],["check","SEPARE O VALOR"],["check","DESCONTO À VISTA"]],"bg":"green"},"cap":"Liste as contas, separe o valor e veja o *desconto* para pagar à [vista.]"},
+ {"id":"s6","type":"icon","p":{"icon":"gift","s":3,"pill":"LIMITE NO NATAL","bg":"pink"},"cap":"E defina um *limite* para os presentes de [Natal.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Segue o *Grana 8-Bit* pra começar o ano no [azul.]"}]},
+
+{"slug":"14_efeito_diderot","title":"O efeito Diderot","caption":"Comprou um celular novo… e de repente precisa de capinha, carregador e fone novo? 📱\n\nIsso tem nome: efeito Diderot. O filósofo Denis Diderot ganhou um robe novo e acabou trocando tudo do escritório pra combinar. Uma compra puxa a outra.\n\n✅ Pense no pacote todo\n✅ Espere 24h antes de comprar\n\n👇 Marca alguém que sempre cai nessa\n\n#efeitodiderot #consumismo #educacaofinanceira #curiosidades #pixelart",
+ "scenes":[
+ {"id":"s1","type":"icon","p":{"icon":"phone","s":2,"bg":"blue"},"cap":"Você compra um *celular* [novo...]"},
+ {"id":"s2","type":"list","p":{"items":[["phone","CAPINHA"],["bolt","CARREGADOR"],["bag","FONE NOVO"]],"bg":"purple"},"cap":"E logo precisa de capinha, carregador e um fone [novo.]"},
+ {"id":"s3","type":"brain","p":{"pill":"EFEITO DIDEROT","bg":"pink"},"cap":"Isso tem nome: *efeito* [Diderot.]"},
+ {"id":"s4","type":"icon","p":{"icon":"crown","s":3,"pill":"UM ROBE NOVO","bg":"gold"},"cap":"O filósofo *Diderot* ganhou um robe novo e trocou tudo do escritório para [combinar.]"},
+ {"id":"s5","type":"bars","p":{"items":[["PLANO",30,[80,220,130]],["REAL",90,[240,80,100]]],"bg":"night"},"cap":"Uma compra puxa a outra, e o gasto cresce sem você [perceber.]"},
+ {"id":"s6","type":"list","p":{"items":[["check","PENSE NO PACOTE"],["clock","ESPERE 24H"]],"bg":"green"},"cap":"Antes de comprar, pense no *pacote* todo e espere vinte e quatro [horas.]"},
+ {"id":"cta","type":"cta","p":{},"cap":"Marca alguém que sempre cai no efeito [Diderot.]"}]}
+]

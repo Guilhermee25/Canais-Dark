@@ -1,0 +1,7 @@
+*.mp4
+*.wav
+kokoro.onnx
+voices.bin
+motor/saida/
+__pycache__/
+prev*.png
