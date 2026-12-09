@@ -17,6 +17,8 @@ for vi, v in enumerate(videos):
         s = dict(s); s.setdefault("sfx", DEFAULT_SFX.get(s["type"], [])); s.setdefault("trp", TR[(k + vi) % len(TR)]); rot.append(s)
     json.dump(rot, open(os.path.join(proj, "roteiro.json"), "w"), ensure_ascii=False, indent=1)
     open(os.path.join(proj, "legenda.txt"), "w").write(v["caption"])
+    if v.get("caption_tiktok"): open(os.path.join(proj, "legenda_tiktok.txt"), "w").write(v["caption_tiktok"])
+    if os.path.exists(os.path.join(proj, v["slug"] + ".mp4")) and os.environ.get("PULAR_PRONTOS"): print("pulado", v["slug"]); continue
     env = dict(os.environ, SFXLIB="sfx8", MUSG="0.2")
     subprocess.run(["python3", "script.py", proj, VOICE], cwd=here, env=env, check=True, stdout=subprocess.DEVNULL)
     subprocess.run(["python3", "pixel_render.py", proj, v["slug"] + ".mp4"], cwd=here, check=True, stdout=subprocess.DEVNULL)
