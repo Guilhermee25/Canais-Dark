@@ -92,9 +92,12 @@
    "ig_publicationId": "1006999f-40ee-411a-91db-535d7da088c3",
    "tt_publicationId": "d60f36eb-7f68-44db-84f5-d2f584325d87",
    "quando": "2026-12-10T07:30:00-03:00",
-   "aprovado": false,
-   "status": "pendente",
-   "ig_tt_status": "pendente"
+   "aprovado": true,
+   "status": "enviado",
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=cjj92gGTdMA",
+   "enviado_em": "2026-12-09"
   },
   {
    "n": 102,
@@ -107,9 +110,12 @@
    "ig_publicationId": "273d3be7-283b-44be-9187-fc988f7c7ffa",
    "tt_publicationId": "a4670ce2-11dc-47fa-900e-4b754ac8f154",
    "quando": "2026-12-10T12:30:00-03:00",
-   "aprovado": false,
-   "status": "pendente",
-   "ig_tt_status": "pendente"
+   "aprovado": true,
+   "status": "enviado",
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=D1h6E3r0VpE",
+   "enviado_em": "2026-12-09"
   },
   {
    "n": 103,
@@ -122,9 +128,12 @@
    "ig_publicationId": "54c954cf-26f3-4c38-a1ed-87cc89023578",
    "tt_publicationId": "6c3507fb-19ec-4388-817f-d0c163170c8c",
    "quando": "2026-12-10T20:30:00-03:00",
-   "aprovado": false,
-   "status": "pendente",
-   "ig_tt_status": "pendente"
+   "aprovado": true,
+   "status": "enviado",
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=O93ep03OK6o",
+   "enviado_em": "2026-12-09"
   },
   {
    "n": 104,
@@ -137,9 +146,10 @@
    "ig_publicationId": "8565db18-b948-4959-8f77-0d5620faba1d",
    "tt_publicationId": "d22d2b22-d852-4982-b323-cd57995fdda9",
    "quando": "2026-12-11T07:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 105,
@@ -152,9 +162,10 @@
    "ig_publicationId": "3e24456e-d069-4af8-9c74-3aec08a8091e",
    "tt_publicationId": "7674f79c-f2f7-4faa-aefe-14f1313c8e29",
    "quando": "2026-12-11T12:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 106,
@@ -167,9 +178,10 @@
    "ig_publicationId": "51471d1f-01e8-48ca-9a6b-717847ffc20f",
    "tt_publicationId": "c450c759-4a8d-4b74-a980-1e7e4ea7d01a",
    "quando": "2026-12-11T20:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 107,
@@ -182,9 +194,10 @@
    "ig_publicationId": "48044fdc-5e5f-4635-a852-917f8fca8591",
    "tt_publicationId": "48e03f8e-3c5f-473c-b037-0c8045e2755d",
    "quando": "2026-12-12T07:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 108,
@@ -197,9 +210,10 @@
    "ig_publicationId": "791b59aa-2dab-47ea-b1fe-6638bd94d72a",
    "tt_publicationId": "98824f95-df6c-4627-be8a-3cf8d5c4bd0c",
    "quando": "2026-12-12T12:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 109,
@@ -212,9 +226,10 @@
    "ig_publicationId": "1270319a-4f15-437d-980e-3553b769c4c3",
    "tt_publicationId": "e97f934c-d083-463b-869e-5a0ebfed6446",
    "quando": "2026-12-12T20:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 110,
@@ -227,9 +242,10 @@
    "ig_publicationId": "3b0bae68-7b16-424d-a62d-5c784575c912",
    "tt_publicationId": "ed915b16-75e0-4ea4-a9c1-28553e343272",
    "quando": "2026-12-13T07:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 111,
@@ -242,9 +258,10 @@
    "ig_publicationId": "2a72f575-0048-453a-9c4f-9b93772631c2",
    "tt_publicationId": "1cb7b268-c3ff-4686-bbbb-d8addb89a7ce",
    "quando": "2026-12-13T12:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 112,
@@ -257,9 +274,10 @@
    "ig_publicationId": "c6447bb9-763c-4bb5-b094-27946f0fc4fd",
    "tt_publicationId": "72a67d9d-a85c-4fef-81a5-3592a6017757",
    "quando": "2026-12-13T20:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 113,
@@ -272,9 +290,10 @@
    "ig_publicationId": "a37032d4-6fd8-495f-ac47-a5aea6ce8534",
    "tt_publicationId": "db9b740a-b57e-467f-b9f4-628bd0be9acf",
    "quando": "2026-12-14T07:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 114,
@@ -287,9 +306,10 @@
    "ig_publicationId": "93ab9183-98c3-4c80-a9ff-106e49acc07e",
    "tt_publicationId": "1da6a7dd-2374-4551-96bd-82af7e20a845",
    "quando": "2026-12-14T12:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 115,
@@ -302,9 +322,10 @@
    "ig_publicationId": "045e4ab7-a942-4fab-aed4-daaeb7e09cb6",
    "tt_publicationId": "859f87fc-91d2-4f6b-b7ba-a1d9c5c85549",
    "quando": "2026-12-14T20:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 116,
@@ -317,9 +338,10 @@
    "ig_publicationId": "3d250b59-f040-411e-8c45-bf6903ecc840",
    "tt_publicationId": "c8fe12f0-9cdb-4cb7-98a1-3cc462973a88",
    "quando": "2026-12-15T07:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 117,
@@ -332,9 +354,10 @@
    "ig_publicationId": "2dae931d-ff11-495f-b415-eeb2d3335e72",
    "tt_publicationId": "05e48b4b-8d9f-4bb0-bc82-e9159444a6bb",
    "quando": "2026-12-15T12:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 118,
@@ -347,9 +370,10 @@
    "ig_publicationId": "912ad432-a604-4d68-901b-02984eff3104",
    "tt_publicationId": "9a91c694-ac2f-44d8-b9b4-c7b5869dd0c5",
    "quando": "2026-12-15T20:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 119,
@@ -362,9 +386,10 @@
    "ig_publicationId": "f55d62b8-22b8-46ea-a30a-db4f5d600f87",
    "tt_publicationId": "ed187a29-f1e7-4a7c-bc48-76f02cd7b574",
    "quando": "2026-12-16T07:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 120,
@@ -377,9 +402,10 @@
    "ig_publicationId": "f6d76652-2586-413e-9961-17bd7723b902",
    "tt_publicationId": "31370dc0-299d-488f-9d50-882217c2f63e",
    "quando": "2026-12-16T12:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   },
   {
    "n": 121,
@@ -392,9 +418,10 @@
    "ig_publicationId": "0b2e216c-7dba-4400-8eb3-5861a40d8383",
    "tt_publicationId": "d6cc040b-983c-4fbf-b30d-915a6b1fcc88",
    "quando": "2026-12-16T20:30:00-03:00",
-   "aprovado": false,
+   "aprovado": true,
    "status": "pendente",
-   "ig_tt_status": "pendente"
+   "ig_tt_status": "agendado",
+   "aprovado_em": "2026-12-09"
   }
  ]
 }
