@@ -1,0 +1,2440 @@
+[
+ {
+  "slug": "01_leite_no_fundo",
+  "title": "Por que o leite fica no fundo do mercado? #Shorts",
+  "caption": "Já reparou que o leite quase sempre fica lá no fundo do mercado? 🥛\n\nAté chegar nele, você atravessa a loja e passa por dezenas de produtos fora da lista. Cada prateleira é um convite ao impulso.\nTambém tem motivo de logística: a refrigeração grande costuma ficar perto do estoque.\n\n✅ Vá com lista\n✅ Siga direto ao que precisa\n\n💬 Você já entrou só pelo leite e saiu com o carrinho cheio?\n\nSegue o @grana8bit 🎮\n\n#truquesdomercado #compraporimpulso #educacaofinanceira #supermercado #pixelart",
+  "caption_tiktok": "Já reparou que o leite quase sempre fica lá no fundo do mercado? 🥛\n\nAté chegar nele, você atravessa a loja e passa por dezenas de produtos fora da lista. Cada prateleira é um convite ao impulso.\nTambém tem motivo de logística: a refrigeração grande costuma ficar perto do estoque.\n\n✅ Vá com lista\n✅ Siga direto ao que precisa\n\n💬 Você já entrou só pelo leite e saiu com o carrinho cheio?\n\nSegue o @grana8bit3 🎮\n\n#truquesdomercado #compraporimpulso #educacaofinanceira #supermercado #pixelart",
+  "tags": [
+   "truques do mercado",
+   "compra por impulso",
+   "supermercado",
+   "educação financeira",
+   "psicologia do consumo",
+   "economia doméstica"
+  ],
+  "quando": "2026-12-10T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "NO FUNDO?",
+     "sub": "POR QUE O LEITE?",
+     "bg": "sky",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Por que o *leite* fica lá no fundo do [mercado?]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "pose": "point",
+     "props": [
+      "cart"
+     ],
+     "bg": "teal"
+    },
+    "cap": "Para você *atravessar* a loja inteira até [chegar.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "cart",
+     "s": 3,
+     "pill": "CORREDORES",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "blue"
+    },
+    "cap": "No caminho, passa por dezenas de produtos que *não* estavam na [lista.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "IMPULSO",
+     "bg": "purple"
+    },
+    "cap": "E cada prateleira é um convite para a compra por [impulso.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "food",
+     "s": 3,
+     "pill": "ESTOQUE",
+     "pc": [
+      90,
+      90,
+      110
+     ],
+     "bg": "gray"
+    },
+    "cap": "Também há logística: a geladeira grande costuma ficar perto do [estoque.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "VÁ COM LISTA"
+      ],
+      [
+       "arrow",
+       "VÁ DIRETO"
+      ],
+      [
+       "x",
+       "SEM DESVIOS"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Vá com lista, siga *direto* para o que precisa e volte sem [desvios.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *leite* se você já caiu nessa [armadilha.]"
+   }
+  ]
+ },
+ {
+  "slug": "02_gasto_dezembro",
+  "title": "Por que você gasta mais em dezembro? #Shorts",
+  "caption": "Dezembro chega e o dinheiro parece evaporar? 🎄 Não é só impressão.\n\nO 13º dá a sensação de dinheiro sobrando, e ao mesmo tempo chegam presentes, ceia, festas e promoções. O clima de \"eu mereço\" deixa o cérebro menos crítico.\n\n✅ Defina um teto de gastos para dezembro\n✅ Separe uma parte para as contas de janeiro\n\n💬 Qual é o seu maior gasto de fim de ano?\n\nSegue o @grana8bit 🎮\n\n#dezembro #decimoterceiro #educacaofinanceira #orcamento #pixelart",
+  "caption_tiktok": "Dezembro chega e o dinheiro parece evaporar? 🎄 Não é só impressão.\n\nO 13º dá a sensação de dinheiro sobrando, e ao mesmo tempo chegam presentes, ceia, festas e promoções. O clima de \"eu mereço\" deixa o cérebro menos crítico.\n\n✅ Defina um teto de gastos para dezembro\n✅ Separe uma parte para as contas de janeiro\n\n💬 Qual é o seu maior gasto de fim de ano?\n\nSegue o @grana8bit3 🎮\n\n#dezembro #decimoterceiro #educacaofinanceira #orcamento #pixelart",
+  "tags": [
+   "gastos de fim de ano",
+   "dezembro",
+   "décimo terceiro",
+   "orçamento",
+   "educação financeira",
+   "psicologia do consumo"
+  ],
+  "quando": "2026-12-10T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "calendar",
+     "s": 4,
+     "bg": "red"
+    },
+    "cap": "Por que você gasta *mais* em [dezembro?]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "happy",
+     "pose": "up",
+     "props": [
+      "bill",
+      "gift"
+     ],
+     "bg": "gold"
+    },
+    "cap": "O *décimo terceiro* cai na conta e dá a sensação de dinheiro [sobrando.]"
+   },
+   {
+    "id": "s3",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "gift",
+       "PRESENTES"
+      ],
+      [
+       "food",
+       "CEIA"
+      ],
+      [
+       "tag",
+       "PROMOÇÕES"
+      ],
+      [
+       "people",
+       "CONFRATERNIZAÇÃO"
+      ]
+     ],
+     "bg": "night"
+    },
+    "cap": "Ao mesmo tempo, chegam presentes, ceia, promoções e [festas.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "EU MEREÇO",
+     "bg": "pink"
+    },
+    "cap": "E o clima de *eu mereço* deixa o cérebro menos [crítico.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "target",
+     "s": 3,
+     "pill": "TETO",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "teal"
+    },
+    "cap": "A saída: defina um *teto* para dezembro antes de gastar o primeiro [real.]"
+   },
+   {
+    "id": "s6",
+    "type": "icon",
+    "p": {
+     "icon": "piggy",
+     "s": 3,
+     "pill": "JANEIRO",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "blue"
+    },
+    "cap": "E separe uma parte para *janeiro*, que vem cheio de [contas.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* pra fechar o ano no [azul.]"
+   }
+  ]
+ },
+ {
+  "slug": "03_carrinho_grande",
+  "title": "Por que o carrinho do mercado é tão grande? #Shorts",
+  "caption": "O tamanho do carrinho não é por acaso 🛒\n\nUm carrinho grande parece vazio mesmo com várias compras, e o cérebro sente vontade de preencher o espaço. Cada item a mais parece pequeno, mas a conta final cresce.\n\n✅ Poucos itens? Use a cesta\n✅ Defina um limite antes de entrar\n\n💬 Você é do time cesta ou do time carrinho?\n\nSegue o @grana8bit 🎮\n\n#truquesdomercado #supermercado #compraporimpulso #educacaofinanceira #pixelart",
+  "caption_tiktok": "O tamanho do carrinho não é por acaso 🛒\n\nUm carrinho grande parece vazio mesmo com várias compras, e o cérebro sente vontade de preencher o espaço. Cada item a mais parece pequeno, mas a conta final cresce.\n\n✅ Poucos itens? Use a cesta\n✅ Defina um limite antes de entrar\n\n💬 Você é do time cesta ou do time carrinho?\n\nSegue o @grana8bit3 🎮\n\n#truquesdomercado #supermercado #compraporimpulso #educacaofinanceira #pixelart",
+  "tags": [
+   "truques do mercado",
+   "carrinho de compras",
+   "supermercado",
+   "compra por impulso",
+   "educação financeira"
+  ],
+  "quando": "2026-12-10T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "pose": "think",
+     "q": true,
+     "props": [
+      "cart"
+     ],
+     "bg": "orange"
+    },
+    "cap": "Por que o *carrinho* do mercado é tão [grande?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "PARECE VAZIO",
+     "sub": "MESMO COM COMPRAS",
+     "bg": "blue",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Porque um carrinho grande *parece vazio* mesmo com várias [compras.]"
+   },
+   {
+    "id": "s3",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "bag",
+      "label": "CESTA"
+     },
+     "right": {
+      "icon": "cart",
+      "label": "CARRINHO"
+     },
+     "win": "left",
+     "bg": "teal"
+    },
+    "cap": "Se vai levar poucos itens, pegue a *cesta*, e não o [carrinho.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "COMPLETAR",
+     "bg": "purple"
+    },
+    "cap": "O cérebro sente vontade de *preencher* o espaço que está [sobrando.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "cart",
+     "n": 5,
+     "s": 1,
+     "bg": "night"
+    },
+    "cap": "E cada item a mais parece pequeno, mas a conta final [cresce.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "LISTA PRONTA"
+      ],
+      [
+       "bag",
+       "USE A CESTA"
+      ],
+      [
+       "target",
+       "LIMITE DE GASTO"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Vá com lista, use a cesta e defina um *limite* antes de [entrar.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *cesta* se você vai testar essa [dica.]"
+   }
+  ]
+ },
+ {
+  "slug": "04_altura_dos_olhos",
+  "title": "Por que os produtos caros ficam na altura dos olhos? #Shorts",
+  "caption": "A prateleira tem um lugar nobre: a altura dos seus olhos 👀\n\nÉ onde a gente olha primeiro e pega sem pensar, por isso é o espaço mais disputado pelas marcas. Muitas vezes, uma opção parecida e mais barata está logo acima ou embaixo.\n\n✅ Olhe as prateleiras de cima e de baixo\n✅ Compare o preço por quilo\n\n💬 Você costuma olhar a prateleira de baixo?\n\nSegue o @grana8bit 🎮\n\n#truquesdomercado #economia #supermercado #educacaofinanceira #pixelart",
+  "caption_tiktok": "A prateleira tem um lugar nobre: a altura dos seus olhos 👀\n\nÉ onde a gente olha primeiro e pega sem pensar, por isso é o espaço mais disputado pelas marcas. Muitas vezes, uma opção parecida e mais barata está logo acima ou embaixo.\n\n✅ Olhe as prateleiras de cima e de baixo\n✅ Compare o preço por quilo\n\n💬 Você costuma olhar a prateleira de baixo?\n\nSegue o @grana8bit3 🎮\n\n#truquesdomercado #economia #supermercado #educacaofinanceira #pixelart",
+  "tags": [
+   "truques do mercado",
+   "prateleira",
+   "supermercado",
+   "economizar no mercado",
+   "educação financeira",
+   "psicologia do consumo"
+  ],
+  "quando": "2026-12-11T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "target",
+     "s": 3,
+     "bg": "gold"
+    },
+    "cap": "Por que os produtos *caros* ficam na altura dos [olhos?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "SEM ESFORÇO",
+     "bg": "pink"
+    },
+    "cap": "Porque é onde a gente olha *primeiro* e pega sem [pensar.]"
+   },
+   {
+    "id": "s3",
+    "type": "bars",
+    "p": {
+     "items": [
+      [
+       "CIMA",
+       45,
+       [
+        70,
+        140,
+        240
+       ]
+      ],
+      [
+       "OLHOS",
+       100,
+       [
+        255,
+        230,
+        80
+       ]
+      ],
+      [
+       "BAIXO",
+       35,
+       [
+        70,
+        140,
+        240
+       ]
+      ]
+     ],
+     "bg": "night"
+    },
+    "cap": "Muitas marcas negociam para ficar nesse ponto, o mais disputado da [prateleira.]"
+   },
+   {
+    "id": "s4",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "pose": "point",
+     "props": [
+      "tag"
+     ],
+     "bg": "teal"
+    },
+    "cap": "A dica: olhe para *cima* e para *baixo* antes de [escolher.]"
+   },
+   {
+    "id": "s5",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "tag",
+      "label": "FAMOSA"
+     },
+     "right": {
+      "icon": "tag",
+      "label": "SIMILAR"
+     },
+     "win": "right",
+     "bg": "blue"
+    },
+    "cap": "Muitas vezes, um similar mais barato está bem ali [embaixo.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "arrow",
+       "OLHE EM CIMA"
+      ],
+      [
+       "arrowdown",
+       "OLHE EMBAIXO"
+      ],
+      [
+       "tag",
+       "COMPARE O QUILO"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Compare o preço por quilo e escolha pelo bolso, não pela [posição.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* pra ver mais truques do [mercado.]"
+   }
+  ]
+ },
+ {
+  "slug": "05_cheque_especial",
+  "title": "Por que o cheque especial é uma armadilha? #Shorts",
+  "caption": "Aquele \"limite\" na sua conta não é dinheiro seu ⚠️\n\nO cheque especial está entre os créditos mais caros. Desde 2020, o teto de juros é de 8% ao mês — numa dívida que não é paga, R$ 1.000 podem passar de R$ 2.500 em um ano (simulação, sem IOF).\n\n✅ Peça para reduzir ou tirar o limite\n✅ Troque a dívida por um crédito mais barato e negocie\n\n💬 O cheque especial já te pegou alguma vez?\n\nSegue o @grana8bit 🎮\n\n#chequeespecial #dividas #juros #educacaofinanceira #pixelart",
+  "caption_tiktok": "Aquele \"limite\" na sua conta não é dinheiro seu ⚠️\n\nO cheque especial está entre os créditos mais caros. Desde 2020, o teto de juros é de 8% ao mês — numa dívida que não é paga, R$ 1.000 podem passar de R$ 2.500 em um ano (simulação, sem IOF).\n\n✅ Peça para reduzir ou tirar o limite\n✅ Troque a dívida por um crédito mais barato e negocie\n\n💬 O cheque especial já te pegou alguma vez?\n\nSegue o @grana8bit3 🎮\n\n#chequeespecial #dividas #juros #educacaofinanceira #pixelart",
+  "tags": [
+   "cheque especial",
+   "juros",
+   "dívidas",
+   "banco",
+   "educação financeira",
+   "finanças pessoais"
+  ],
+  "quando": "2026-12-11T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "bank",
+     "s": 3,
+     "pill": "CHEQUE ESPECIAL",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "red"
+    },
+    "cap": "Por que o *cheque especial* é uma [armadilha?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "JUROS ALTOS",
+     "sub": "DOS MAIS CAROS",
+     "bg": "night",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "Porque os juros dele estão entre os mais *caros* do [mercado.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "warning",
+     "s": 3,
+     "pill": "NÃO É SALDO",
+     "pc": [
+      240,
+      130,
+      60
+     ],
+     "bg": "orange"
+    },
+    "cap": "E muitos bancos mostram o limite junto do saldo, como se fosse [seu.]"
+   },
+   {
+    "id": "s4",
+    "type": "count",
+    "p": {
+     "from": 1000,
+     "to": 1080,
+     "label": "EM 1 MÊS",
+     "bg": "purple",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "O teto é *oito por cento* ao mês. Mil reais podem virar mil e [oitenta.]"
+   },
+   {
+    "id": "s5",
+    "type": "count",
+    "p": {
+     "from": 1080,
+     "to": 2518,
+     "label": "EM 1 ANO",
+     "bg": "night",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "Em um ano sem pagar, mais de *dois mil e quinhentos* [reais.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "x",
+       "TIRE O LIMITE"
+      ],
+      [
+       "check",
+       "TROQUE A DÍVIDA"
+      ],
+      [
+       "bulb",
+       "NEGOCIE"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Reduza o limite e troque a dívida por um crédito mais [barato.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *eu já* se ele já te [pegou.]"
+   }
+  ]
+ },
+ {
+  "slug": "06_compra_triste",
+  "title": "Por que a gente compra quando está triste? #Shorts",
+  "caption": "Dia ruim, carrinho cheio? 😔 Você não está sozinho.\n\nComprar dá uma sensação rápida de recompensa, mas o alívio passa e a fatura fica. Às vezes ainda vem a culpa, e o ciclo recomeça.\n\n✅ Quando bater a vontade, espere e saia do app\n✅ Tire o cartão salvo das lojas\n✅ Troque a compra por uma conversa ou uma caminhada\n\n💬 O que você faz quando bate a vontade de comprar?\n\nSegue o @grana8bit 🎮\n\n#compraemocional #psicologiadoconsumo #saudefinanceira #educacaofinanceira #pixelart",
+  "caption_tiktok": "Dia ruim, carrinho cheio? 😔 Você não está sozinho.\n\nComprar dá uma sensação rápida de recompensa, mas o alívio passa e a fatura fica. Às vezes ainda vem a culpa, e o ciclo recomeça.\n\n✅ Quando bater a vontade, espere e saia do app\n✅ Tire o cartão salvo das lojas\n✅ Troque a compra por uma conversa ou uma caminhada\n\n💬 O que você faz quando bate a vontade de comprar?\n\nSegue o @grana8bit3 🎮\n\n#compraemocional #psicologiadoconsumo #saudefinanceira #educacaofinanceira #pixelart",
+  "tags": [
+   "compra emocional",
+   "psicologia do consumo",
+   "compra por impulso",
+   "saúde financeira",
+   "educação financeira"
+  ],
+  "quando": "2026-12-11T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "sad",
+     "props": [
+      "bag"
+     ],
+     "bg": "gray"
+    },
+    "cap": "Por que a gente *compra* quando está [triste?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "RECOMPENSA",
+     "bg": "purple"
+    },
+    "cap": "Porque comprar dá uma sensação rápida de *recompensa* no [cérebro.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "clock",
+     "s": 3,
+     "pill": "ESPERE",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "teal"
+    },
+    "cap": "A dica: quando bater a vontade, *espere* e saia do app por um [tempo.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "chartdown",
+     "s": 3,
+     "pill": "PASSA RÁPIDO",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "night"
+    },
+    "cap": "O alívio passa rápido, mas a fatura chega no mês [seguinte.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "card",
+     "s": 3,
+     "pill": "CULPA",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "red"
+    },
+    "cap": "E a culpa pode deixar você ainda mais [triste.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "phone",
+       "APAGUE O CARTÃO"
+      ],
+      [
+       "people",
+       "LIGUE PRA ALGUÉM"
+      ],
+      [
+       "heart",
+       "CAMINHE"
+      ]
+     ],
+     "bg": "sky"
+    },
+    "cap": "Tire o cartão salvo dos apps e troque a compra por uma [caminhada.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* e cuida do seu bolso e da sua [cabeça.]"
+   }
+  ]
+ },
+ {
+  "slug": "07_musica_lenta",
+  "title": "Por que o mercado toca música lenta? #Shorts",
+  "caption": "A trilha sonora do mercado também quer o seu dinheiro 🎵\n\nEm 1982, o pesquisador Ronald Milliman testou o ritmo da música num supermercado: com música lenta, as pessoas andaram mais devagar e as vendas foram cerca de 38% maiores do que com música rápida.\n\n✅ Use fone de ouvido\n✅ Defina quanto tempo vai ficar\n✅ Compre só o que está na lista\n\n💬 Você já reparou na música do seu mercado?\n\nSegue o @grana8bit 🎮\n\n#truquesdomercado #psicologiadoconsumo #supermercado #educacaofinanceira #pixelart",
+  "caption_tiktok": "A trilha sonora do mercado também quer o seu dinheiro 🎵\n\nEm 1982, o pesquisador Ronald Milliman testou o ritmo da música num supermercado: com música lenta, as pessoas andaram mais devagar e as vendas foram cerca de 38% maiores do que com música rápida.\n\n✅ Use fone de ouvido\n✅ Defina quanto tempo vai ficar\n✅ Compre só o que está na lista\n\n💬 Você já reparou na música do seu mercado?\n\nSegue o @grana8bit3 🎮\n\n#truquesdomercado #psicologiadoconsumo #supermercado #educacaofinanceira #pixelart",
+  "tags": [
+   "truques do mercado",
+   "música no mercado",
+   "psicologia do consumo",
+   "supermercado",
+   "educação financeira"
+  ],
+  "quando": "2026-12-12T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "MÚSICA LENTA",
+     "sub": "NO MERCADO?",
+     "bg": "night",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Por que o mercado toca *música* [lenta?]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "props": [
+      "cart"
+     ],
+     "bg": "blue"
+    },
+    "cap": "Porque música lenta faz você *andar mais devagar* pelos [corredores.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "clock",
+     "s": 3,
+     "pill": "MAIS TEMPO",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "teal"
+    },
+    "cap": "Mais tempo na loja significa mais chance de colocar coisas no [carrinho.]"
+   },
+   {
+    "id": "s4",
+    "type": "bars",
+    "p": {
+     "items": [
+      [
+       "RÁPIDA",
+       100,
+       [
+        70,
+        140,
+        240
+       ]
+      ],
+      [
+       "LENTA",
+       138,
+       [
+        255,
+        230,
+        80
+       ],
+       "+38"
+      ]
+     ],
+     "bg": "purple"
+    },
+    "cap": "Em mil novecentos e oitenta e dois, o pesquisador Ronald Milliman testou isso num [supermercado.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "chartup",
+     "s": 3,
+     "pill": "VENDAS",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "green"
+    },
+    "cap": "Com música lenta, as vendas foram cerca de *trinta e oito por cento* [maiores.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "phone",
+       "FONE DE OUVIDO"
+      ],
+      [
+       "clock",
+       "TEMPO DEFINIDO"
+      ],
+      [
+       "check",
+       "SÓ A LISTA"
+      ]
+     ],
+     "bg": "orange"
+    },
+    "cap": "Use fone, defina quanto tempo vai ficar e compre só o que está na [lista.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *música* se você já reparou [nisso.]"
+   }
+  ]
+ },
+ {
+  "slug": "08_frete_gratis",
+  "title": "Por que o frete grátis faz você gastar mais? #Shorts",
+  "caption": "Faltam R$ 20 pro frete grátis… e lá vai mais um item no carrinho 📦\n\nA palavra \"grátis\" pesa mais no cérebro do que deveria. Para não pagar frete, a gente completa o pedido com coisas que nem precisava — e às vezes o item extra custa mais que o frete.\n\n✅ Compare o valor total\n✅ Só complete com o que você já ia comprar\n(valores simulados)\n\n💬 Você já comprou algo só pra ganhar frete grátis?\n\nSegue o @grana8bit 🎮\n\n#fretegratis #comprasonline #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "caption_tiktok": "Faltam R$ 20 pro frete grátis… e lá vai mais um item no carrinho 📦\n\nA palavra \"grátis\" pesa mais no cérebro do que deveria. Para não pagar frete, a gente completa o pedido com coisas que nem precisava — e às vezes o item extra custa mais que o frete.\n\n✅ Compare o valor total\n✅ Só complete com o que você já ia comprar\n(valores simulados)\n\n💬 Você já comprou algo só pra ganhar frete grátis?\n\nSegue o @grana8bit3 🎮\n\n#fretegratis #comprasonline #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "tags": [
+   "frete grátis",
+   "compras online",
+   "psicologia do consumo",
+   "compra por impulso",
+   "educação financeira"
+  ],
+  "quando": "2026-12-12T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "phone": true,
+     "q": true,
+     "bg": "sky"
+    },
+    "cap": "Por que o *frete grátis* faz você gastar [mais?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "GRÁTIS!",
+     "bg": "pink"
+    },
+    "cap": "Porque a palavra *grátis* mexe com o cérebro mais do que [deveria.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "cart",
+     "s": 3,
+     "pill": "VALOR MÍNIMO",
+     "pc": [
+      240,
+      130,
+      60
+     ],
+     "bg": "orange"
+    },
+    "cap": "E para ganhar o frete, você completa o carrinho com coisas que nem [precisava.]"
+   },
+   {
+    "id": "s4",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "car",
+      "label": "FRETE 15"
+     },
+     "right": {
+      "icon": "bag",
+      "label": "EXTRA 40"
+     },
+     "win": "left",
+     "bg": "blue"
+    },
+    "cap": "Pagar quinze de frete pode sair mais *barato* que um item extra de [quarenta.]"
+   },
+   {
+    "id": "s5",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "SOME O TOTAL"
+      ],
+      [
+       "x",
+       "SEM ITEM EXTRA"
+      ],
+      [
+       "clock",
+       "JUNTE PEDIDOS"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Compare o valor total e só complete o carrinho com o que já ia [comprar.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* antes de fechar o próximo [pedido.]"
+   }
+  ]
+ },
+ {
+  "slug": "09_amigo_secreto",
+  "title": "Como fazer amigo secreto sem estourar o orçamento? #Shorts",
+  "caption": "Amigo secreto é ótimo… até o presente estourar o seu orçamento 🎁\n\nCombine um valor fixo com o grupo antes do sorteio e peça que cada um deixe uma lista com 3 opções. Assim ninguém compra no chute.\n\n✅ Separe o dinheiro do presente hoje\n✅ Nada de parcelar presente de fim de ano\n\n💬 Qual o valor do amigo secreto aí na sua turma?\n\nSegue o @grana8bit 🎮\n\n#amigosecreto #natal #orcamento #educacaofinanceira #pixelart",
+  "caption_tiktok": "Amigo secreto é ótimo… até o presente estourar o seu orçamento 🎁\n\nCombine um valor fixo com o grupo antes do sorteio e peça que cada um deixe uma lista com 3 opções. Assim ninguém compra no chute.\n\n✅ Separe o dinheiro do presente hoje\n✅ Nada de parcelar presente de fim de ano\n\n💬 Qual o valor do amigo secreto aí na sua turma?\n\nSegue o @grana8bit3 🎮\n\n#amigosecreto #natal #orcamento #educacaofinanceira #pixelart",
+  "tags": [
+   "amigo secreto",
+   "presentes de natal",
+   "orçamento",
+   "natal",
+   "educação financeira"
+  ],
+  "quando": "2026-12-12T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "gift",
+     "s": 3,
+     "bg": "red"
+    },
+    "cap": "Como fazer *amigo secreto* sem estourar o [orçamento?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "VALOR FIXO",
+     "sub": "COMBINE ANTES",
+     "bg": "gold",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    "cap": "Primeiro: combine um *valor fixo* com o grupo antes do [sorteio.]"
+   },
+   {
+    "id": "s3",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "phone",
+       "LISTA DE DESEJOS"
+      ],
+      [
+       "target",
+       "3 OPÇÕES"
+      ]
+     ],
+     "bg": "teal"
+    },
+    "cap": "Depois, peça que cada um deixe uma lista com três [opções.]"
+   },
+   {
+    "id": "s4",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "happy",
+     "pose": "wave",
+     "props": [
+      "gift"
+     ],
+     "bg": "purple"
+    },
+    "cap": "Assim ninguém compra no chute e o presente acerta em [cheio.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "wallet",
+     "s": 3,
+     "pill": "SEPARE JÁ",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "green"
+    },
+    "cap": "Separe o dinheiro do presente hoje, para ele não sumir no meio das [festas.]"
+   },
+   {
+    "id": "s6",
+    "type": "no",
+    "p": {
+     "icon": "card",
+     "pill": "SEM PARCELAR",
+     "bg": "night"
+    },
+    "cap": "E nada de *parcelar* presente de fim de [ano.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Marca aqui o amigo que *sempre* passa do [valor.]"
+   }
+  ]
+ },
+ {
+  "slug": "10_leve3_pague2",
+  "title": "Por que o 'leve 3 pague 2' nem sempre compensa? #Shorts",
+  "caption": "\"Leve 3, pague 2\" parece vantagem garantida… mas nem sempre é 🏷️\n\nSó é desconto se você for usar tudo antes de estragar. E vale comparar o preço por unidade com outras marcas e embalagens: às vezes a promoção nem é a opção mais barata.\n\n✅ Vou usar tudo?\n✅ Dá tempo antes da validade?\n(valores simulados)\n\n💬 Qual promoção você já se arrependeu de pegar?\n\nSegue o @grana8bit 🎮\n\n#truquesdomercado #promocao #supermercado #educacaofinanceira #pixelart",
+  "caption_tiktok": "\"Leve 3, pague 2\" parece vantagem garantida… mas nem sempre é 🏷️\n\nSó é desconto se você for usar tudo antes de estragar. E vale comparar o preço por unidade com outras marcas e embalagens: às vezes a promoção nem é a opção mais barata.\n\n✅ Vou usar tudo?\n✅ Dá tempo antes da validade?\n(valores simulados)\n\n💬 Qual promoção você já se arrependeu de pegar?\n\nSegue o @grana8bit3 🎮\n\n#truquesdomercado #promocao #supermercado #educacaofinanceira #pixelart",
+  "tags": [
+   "truques do mercado",
+   "promoção",
+   "leve 3 pague 2",
+   "supermercado",
+   "educação financeira"
+  ],
+  "quando": "2026-12-13T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "LEVE 3 = 2?",
+     "sub": "NEM SEMPRE COMPENSA",
+     "bg": "orange",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    "cap": "Por que o *leve três, pague dois* nem sempre [compensa?]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "pose": "think",
+     "props": [
+      "food"
+     ],
+     "bg": "teal"
+    },
+    "cap": "Porque só é desconto se você for *usar* tudo antes de [estragar.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "tag",
+     "s": 3,
+     "pill": "PREÇO UNITÁRIO",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "blue"
+    },
+    "cap": "Compare o preço por unidade com outras embalagens e [marcas.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "PROMOÇÃO!",
+     "bg": "pink"
+    },
+    "cap": "O cartaz de promoção faz o cérebro achar que está [ganhando.]"
+   },
+   {
+    "id": "s5",
+    "type": "count",
+    "p": {
+     "to": 30,
+     "label": "EM VEZ DE R$ 15",
+     "bg": "red",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Se você só precisava de um, pagou trinta em vez de [quinze.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "VOU USAR?"
+      ],
+      [
+       "clock",
+       "VALIDADE"
+      ],
+      [
+       "tag",
+       "PREÇO POR UNIDADE"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Antes de pegar, pense: vou usar tudo? Dá tempo antes da [validade?]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* pra não cair em promoção de [mentira.]"
+   }
+  ]
+ },
+ {
+  "slug": "11_promocao_natal",
+  "title": "Por que a promoção de Natal pode enganar? #Shorts",
+  "caption": "Nem todo desconto de Natal é desconto de verdade 🎅\n\nAlguns preços sobem antes da promoção, e o \"desconto\" só volta ao valor normal. O medo de perder a oferta e o aviso de \"só hoje\" atrapalham a comparação.\n\n✅ Confira o histórico de preços em sites comparadores\n✅ Compare pelo menos 3 lojas\n✅ Compre só o que estava planejado\n\n💬 Você já viu um desconto falso? Conta aqui!\n\nSegue o @grana8bit 🎮\n\n#natal #promocao #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "caption_tiktok": "Nem todo desconto de Natal é desconto de verdade 🎅\n\nAlguns preços sobem antes da promoção, e o \"desconto\" só volta ao valor normal. O medo de perder a oferta e o aviso de \"só hoje\" atrapalham a comparação.\n\n✅ Confira o histórico de preços em sites comparadores\n✅ Compare pelo menos 3 lojas\n✅ Compre só o que estava planejado\n\n💬 Você já viu um desconto falso? Conta aqui!\n\nSegue o @grana8bit3 🎮\n\n#natal #promocao #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "tags": [
+   "promoção de natal",
+   "desconto falso",
+   "compras de natal",
+   "psicologia do consumo",
+   "educação financeira"
+  ],
+  "quando": "2026-12-13T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "pose": "shrug",
+     "q": true,
+     "props": [
+      "tag"
+     ],
+     "bg": "red"
+    },
+    "cap": "Por que a *promoção de Natal* pode te [enganar?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "INFLADO",
+     "sub": "ANTES DO DESCONTO",
+     "bg": "night",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "Porque alguns preços *sobem* antes da promoção, e o desconto vira [ilusão.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "phone",
+     "s": 3,
+     "pill": "HISTÓRICO",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "blue"
+    },
+    "cap": "A dica: confira o *histórico de preços* em sites [comparadores.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "clock",
+     "s": 3,
+     "pill": "SÓ HOJE",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "orange"
+    },
+    "cap": "E desconfie do *só hoje*: a pressa atrapalha a [comparação.]"
+   },
+   {
+    "id": "s5",
+    "type": "brain",
+    "p": {
+     "pill": "NÃO PERCA!",
+     "bg": "purple"
+    },
+    "cap": "O medo de perder a oferta fala mais alto que a [razão.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "COMPARE 3 LOJAS"
+      ],
+      [
+       "x",
+       "SEM PRESSA"
+      ],
+      [
+       "target",
+       "SÓ O PLANEJADO"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Compare pelo menos três lojas e compre só o que já estava [planejado.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *Natal* se você já viu um desconto [falso.]"
+   }
+  ]
+ },
+ {
+  "slug": "12_assinaturas",
+  "title": "Por que as assinaturas esquecidas drenam seu salário? #Shorts",
+  "caption": "Aquela assinatura que você nem lembra que tem… ainda está cobrando 📱\n\nA cobrança é automática e pequena, então o cérebro para de notar. 4 assinaturas de R$ 30 são R$ 120 por mês — R$ 1.440 por ano.\n\n✅ Revise a fatura todo mês\n✅ Cancele o que você não usou\n(valores simulados)\n\n💬 Quantas assinaturas você paga hoje?\n\nSegue o @grana8bit 🎮\n\n#assinaturas #gastosinvisiveis #orcamento #educacaofinanceira #pixelart",
+  "caption_tiktok": "Aquela assinatura que você nem lembra que tem… ainda está cobrando 📱\n\nA cobrança é automática e pequena, então o cérebro para de notar. 4 assinaturas de R$ 30 são R$ 120 por mês — R$ 1.440 por ano.\n\n✅ Revise a fatura todo mês\n✅ Cancele o que você não usou\n(valores simulados)\n\n💬 Quantas assinaturas você paga hoje?\n\nSegue o @grana8bit3 🎮\n\n#assinaturas #gastosinvisiveis #orcamento #educacaofinanceira #pixelart",
+  "tags": [
+   "assinaturas",
+   "streaming",
+   "gastos invisíveis",
+   "orçamento",
+   "educação financeira",
+   "finanças pessoais"
+  ],
+  "quando": "2026-12-13T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "phone",
+     "s": 3,
+     "bg": "night"
+    },
+    "cap": "Por que as *assinaturas esquecidas* drenam seu [salário?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "NO AUTOMÁTICO",
+     "bg": "pink"
+    },
+    "cap": "Porque a cobrança é *automática* e pequena, e o cérebro para de [notar.]"
+   },
+   {
+    "id": "s3",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "REVISE A FATURA"
+      ],
+      [
+       "x",
+       "CANCELE"
+      ],
+      [
+       "calendar",
+       "TODO MÊS"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "A dica: revise a fatura e *cancele* o que você não usou no último [mês.]"
+   },
+   {
+    "id": "s4",
+    "type": "bars",
+    "p": {
+     "items": [
+      [
+       "1",
+       30,
+       [
+        240,
+        130,
+        60
+       ]
+      ],
+      [
+       "2",
+       60,
+       [
+        240,
+        130,
+        60
+       ]
+      ],
+      [
+       "3",
+       90,
+       [
+        240,
+        130,
+        60
+       ]
+      ],
+      [
+       "4",
+       120,
+       [
+        255,
+        90,
+        90
+       ],
+       "120"
+      ]
+     ],
+     "bg": "purple"
+    },
+    "cap": "Quatro assinaturas de trinta reais somam cento e vinte por [mês.]"
+   },
+   {
+    "id": "s5",
+    "type": "count",
+    "p": {
+     "to": 1440,
+     "label": "POR ANO",
+     "bg": "red",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "São *mil quatrocentos e quarenta* reais por [ano.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "happy",
+     "props": [
+      "piggy"
+     ],
+     "bg": "teal"
+    },
+    "cap": "Dinheiro que poderia ir para a sua [reserva.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta quantas *assinaturas* você tem [hoje.]"
+   }
+  ]
+ },
+ {
+  "slug": "13_pipoca_media",
+  "title": "Por que a pipoca média existe? #Shorts",
+  "caption": "A pipoca média não está ali pra você comprar 🍿\n\nÉ o efeito isca: uma opção colocada só para a maior parecer um achado. Dan Ariely mostrou isso com assinaturas da revista The Economist — com a opção isca no meio, a maioria escolheu o pacote mais caro; sem ela, a maioria foi no mais barato.\n\n✅ Decida quanto você quer antes de olhar a tabela\n(preços da pipoca simulados)\n\n💬 Você já foi no tamanho grande \"porque era só um pouquinho a mais\"?\n\nSegue o @grana8bit 🎮\n\n#efeitoisca #psicologiadoconsumo #cinema #educacaofinanceira #pixelart",
+  "caption_tiktok": "A pipoca média não está ali pra você comprar 🍿\n\nÉ o efeito isca: uma opção colocada só para a maior parecer um achado. Dan Ariely mostrou isso com assinaturas da revista The Economist — com a opção isca no meio, a maioria escolheu o pacote mais caro; sem ela, a maioria foi no mais barato.\n\n✅ Decida quanto você quer antes de olhar a tabela\n(preços da pipoca simulados)\n\n💬 Você já foi no tamanho grande \"porque era só um pouquinho a mais\"?\n\nSegue o @grana8bit3 🎮\n\n#efeitoisca #psicologiadoconsumo #cinema #educacaofinanceira #pixelart",
+  "tags": [
+   "efeito isca",
+   "psicologia do consumo",
+   "dan ariely",
+   "preços",
+   "educação financeira"
+  ],
+  "quando": "2026-12-14T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "PIPOCA MÉDIA",
+     "sub": "PRA QUÊ?",
+     "bg": "red",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Por que a *pipoca média* [existe?]"
+   },
+   {
+    "id": "s2",
+    "type": "bars",
+    "p": {
+     "items": [
+      [
+       "P",
+       10,
+       [
+        70,
+        140,
+        240
+       ],
+       "10"
+      ],
+      [
+       "M",
+       18,
+       [
+        240,
+        130,
+        60
+       ],
+       "18"
+      ],
+      [
+       "G",
+       20,
+       [
+        80,
+        220,
+        130
+       ],
+       "20"
+      ]
+     ],
+     "bg": "night"
+    },
+    "cap": "Olha: pequena dez, média dezoito, grande [vinte.]"
+   },
+   {
+    "id": "s3",
+    "type": "brain",
+    "p": {
+     "pill": "ISCA",
+     "bg": "pink"
+    },
+    "cap": "A média é uma *isca*: existe para a grande parecer um [achado.]"
+   },
+   {
+    "id": "s4",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "pose": "point",
+     "props": [
+      "bulb"
+     ],
+     "bg": "blue"
+    },
+    "cap": "O psicólogo Dan Ariely mostrou isso com assinaturas da revista The [Economist.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "chartup",
+     "s": 3,
+     "pill": "MAIS CARO",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "purple"
+    },
+    "cap": "Com a isca, a maioria escolheu o pacote *mais caro*. Sem ela, o mais [barato.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "target",
+       "O QUE EU QUERO?"
+      ],
+      [
+       "x",
+       "IGNORE O MEIO"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "A dica: decida quanto você *quer* antes de olhar a [tabela.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* pra não cair em mais [iscas.]"
+   }
+  ]
+ },
+ {
+  "slug": "14_vies_do_presente",
+  "title": "Por que é tão difícil guardar dinheiro? #Shorts",
+  "caption": "Você promete que vai guardar… e no fim do mês não sobrou nada? 🐷\n\nÉ o viés do presente: o cérebro dá mais valor ao prazer de agora do que a um benefício lá na frente. Por isso a compra de hoje quase sempre ganha.\n\n✅ Guarde assim que o salário cair\n✅ Programe uma transferência automática\n✅ Comece pequeno: o hábito importa mais que o valor\n\n💬 Você guarda antes ou depois de gastar?\n\nSegue o @grana8bit 🎮\n\n#guardardinheiro #viesdopresente #poupar #educacaofinanceira #pixelart",
+  "caption_tiktok": "Você promete que vai guardar… e no fim do mês não sobrou nada? 🐷\n\nÉ o viés do presente: o cérebro dá mais valor ao prazer de agora do que a um benefício lá na frente. Por isso a compra de hoje quase sempre ganha.\n\n✅ Guarde assim que o salário cair\n✅ Programe uma transferência automática\n✅ Comece pequeno: o hábito importa mais que o valor\n\n💬 Você guarda antes ou depois de gastar?\n\nSegue o @grana8bit3 🎮\n\n#guardardinheiro #viesdopresente #poupar #educacaofinanceira #pixelart",
+  "tags": [
+   "viés do presente",
+   "guardar dinheiro",
+   "poupar",
+   "psicologia do consumo",
+   "educação financeira",
+   "hábitos financeiros"
+  ],
+  "quando": "2026-12-14T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "sad",
+     "pose": "think",
+     "q": true,
+     "props": [
+      "piggy"
+     ],
+     "bg": "gray"
+    },
+    "cap": "Por que é tão *difícil* guardar [dinheiro?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "AGORA",
+     "bg": "purple"
+    },
+    "cap": "Por causa do *viés do presente*: o cérebro valoriza mais o prazer de [agora.]"
+   },
+   {
+    "id": "s3",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "bag",
+      "label": "HOJE"
+     },
+     "right": {
+      "icon": "piggy",
+      "label": "FUTURO"
+     },
+     "win": "left",
+     "bg": "orange"
+    },
+    "cap": "O futuro parece distante, então a compra de hoje sempre [ganha.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "calendar",
+     "s": 3,
+     "pill": "DIA DO SALÁRIO",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "teal"
+    },
+    "cap": "A saída: guarde *assim que o salário cair*, antes de [gastar.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "bolt",
+     "s": 3,
+     "pill": "AUTOMÁTICO",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "blue"
+    },
+    "cap": "Programe uma transferência automática e tire a decisão das suas [mãos.]"
+   },
+   {
+    "id": "s6",
+    "type": "stack",
+    "p": {
+     "label": "COMECE PEQUENO",
+     "bg": "green"
+    },
+    "cap": "Pode começar pequeno. O que importa é o [hábito.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *eu guardo* se você vai começar este [mês.]"
+   }
+  ]
+ },
+ {
+  "slug": "15_regra_24_horas",
+  "title": "Você conhece a regra das 24 horas antes de comprar? #Shorts",
+  "caption": "Uma regra simples que segura a compra por impulso ⏰\n\nQuer algo que não estava nos planos? Espere 24 horas. Deixe no carrinho, feche o app e volte amanhã. Se ainda fizer sentido, compre sem culpa. Se a vontade esfriou, você economizou.\n\n✅ Para compras grandes, espere até uma semana\n\n💬 Qual foi a última compra que você se arrependeu?\n\nSegue o @grana8bit 🎮\n\n#compraporimpulso #economizar #habitosfinanceiros #educacaofinanceira #pixelart",
+  "caption_tiktok": "Uma regra simples que segura a compra por impulso ⏰\n\nQuer algo que não estava nos planos? Espere 24 horas. Deixe no carrinho, feche o app e volte amanhã. Se ainda fizer sentido, compre sem culpa. Se a vontade esfriou, você economizou.\n\n✅ Para compras grandes, espere até uma semana\n\n💬 Qual foi a última compra que você se arrependeu?\n\nSegue o @grana8bit3 🎮\n\n#compraporimpulso #economizar #habitosfinanceiros #educacaofinanceira #pixelart",
+  "tags": [
+   "regra das 24 horas",
+   "compra por impulso",
+   "hábitos financeiros",
+   "economizar",
+   "educação financeira"
+  ],
+  "quando": "2026-12-14T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "clock",
+     "s": 3,
+     "bg": "sky"
+    },
+    "cap": "Você conhece a regra das *vinte e quatro horas* antes de [comprar?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "ESPERE 24H",
+     "sub": "ANTES DE COMPRAR",
+     "bg": "orange",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    "cap": "É simples: quer algo que não estava nos planos? Espere um [dia.]"
+   },
+   {
+    "id": "s3",
+    "type": "brain",
+    "p": {
+     "pill": "ESFRIOU",
+     "bg": "pink"
+    },
+    "cap": "A vontade de comprar costuma *esfriar* quando o impulso [passa.]"
+   },
+   {
+    "id": "s4",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "pose": "think",
+     "props": [
+      "phone"
+     ],
+     "bg": "teal"
+    },
+    "cap": "Deixe o produto no carrinho, feche o app e volte [amanhã.]"
+   },
+   {
+    "id": "s5",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "fire",
+      "label": "IMPULSO"
+     },
+     "right": {
+      "icon": "check",
+      "label": "DECISÃO"
+     },
+     "win": "right",
+     "bg": "blue"
+    },
+    "cap": "Se ainda fizer sentido, compre sem culpa. Se não, você [economizou.]"
+   },
+   {
+    "id": "s6",
+    "type": "icon",
+    "p": {
+     "icon": "calendar",
+     "s": 3,
+     "pill": "COMPRA GRANDE",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "night"
+    },
+    "cap": "Para compras maiores, vale esperar até uma [semana.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Salva o vídeo e testa na *próxima* [compra.]"
+   }
+  ]
+ },
+ {
+  "slug": "16_produtos_mudam",
+  "title": "Por que o mercado muda os produtos de lugar? #Shorts",
+  "caption": "Você vai buscar o de sempre… e ele mudou de lugar de novo 🤔\n\nUm dos motivos: quando tudo fica no mesmo lugar, você compra no piloto automático. Mudando a ordem, você procura mais, vê mais produtos e aumenta a chance de comprar por impulso.\n\n✅ Siga a lista\n✅ Pergunte onde está em vez de rodar a loja\n✅ Menos tempo lá dentro = menos gasto\n\n💬 Seu mercado também vive mudando tudo de lugar?\n\nSegue o @grana8bit 🎮\n\n#truquesdomercado #supermercado #compraporimpulso #educacaofinanceira #pixelart",
+  "caption_tiktok": "Você vai buscar o de sempre… e ele mudou de lugar de novo 🤔\n\nUm dos motivos: quando tudo fica no mesmo lugar, você compra no piloto automático. Mudando a ordem, você procura mais, vê mais produtos e aumenta a chance de comprar por impulso.\n\n✅ Siga a lista\n✅ Pergunte onde está em vez de rodar a loja\n✅ Menos tempo lá dentro = menos gasto\n\n💬 Seu mercado também vive mudando tudo de lugar?\n\nSegue o @grana8bit3 🎮\n\n#truquesdomercado #supermercado #compraporimpulso #educacaofinanceira #pixelart",
+  "tags": [
+   "truques do mercado",
+   "supermercado",
+   "compra por impulso",
+   "psicologia do consumo",
+   "educação financeira"
+  ],
+  "quando": "2026-12-15T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "pose": "shrug",
+     "q": true,
+     "props": [
+      "cart"
+     ],
+     "bg": "orange"
+    },
+    "cap": "Por que o mercado muda os produtos de [lugar?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "PROCURE!",
+     "sub": "E ACHE OUTRAS COISAS",
+     "bg": "blue",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Um dos motivos: enquanto você *procura*, vê produtos que não ia [comprar.]"
+   },
+   {
+    "id": "s3",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "SIGA A LISTA"
+      ],
+      [
+       "people",
+       "PERGUNTE"
+      ],
+      [
+       "x",
+       "NÃO RODE A LOJA"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "A dica: siga a *lista* e pergunte, em vez de rodar a [loja.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "AUTOMÁTICO",
+     "bg": "purple"
+    },
+    "cap": "Quando tudo está no lugar de sempre, você compra no piloto [automático.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "bag",
+     "n": 4,
+     "s": 1,
+     "pill": "IMPULSO",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "night"
+    },
+    "cap": "Mudando a ordem, a loja quebra esse hábito e estimula o [impulso.]"
+   },
+   {
+    "id": "s6",
+    "type": "icon",
+    "p": {
+     "icon": "clock",
+     "s": 3,
+     "pill": "MENOS TEMPO",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "teal"
+    },
+    "cap": "Quanto menos tempo você passa lá dentro, menos você [gasta.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* pra série *Truques do* [Mercado.]"
+   }
+  ]
+ },
+ {
+  "slug": "17_ultimas_unidades",
+  "title": "Por que 'últimas unidades' te faz comprar? #Shorts",
+  "caption": "\"Últimas unidades!\" e de repente você precisa daquilo 😅\n\nÉ o efeito escassez: o que parece raro parece mais valioso. Num estudo clássico dos anos 1970 (Worchel), biscoitos de um pote quase vazio foram avaliados como melhores que os de um pote cheio. Contadores e avisos de estoque criam pressa.\n\n✅ Pergunte: eu compraria mesmo sem esse aviso?\n✅ Compare preços antes\n\n💬 Qual aviso de \"últimas unidades\" já te pegou?\n\nSegue o @grana8bit 🎮\n\n#efeitoescassez #psicologiadoconsumo #compraporimpulso #educacaofinanceira #pixelart",
+  "caption_tiktok": "\"Últimas unidades!\" e de repente você precisa daquilo 😅\n\nÉ o efeito escassez: o que parece raro parece mais valioso. Num estudo clássico dos anos 1970 (Worchel), biscoitos de um pote quase vazio foram avaliados como melhores que os de um pote cheio. Contadores e avisos de estoque criam pressa.\n\n✅ Pergunte: eu compraria mesmo sem esse aviso?\n✅ Compare preços antes\n\n💬 Qual aviso de \"últimas unidades\" já te pegou?\n\nSegue o @grana8bit3 🎮\n\n#efeitoescassez #psicologiadoconsumo #compraporimpulso #educacaofinanceira #pixelart",
+  "tags": [
+   "efeito escassez",
+   "psicologia do consumo",
+   "compra por impulso",
+   "compras online",
+   "educação financeira"
+  ],
+  "quando": "2026-12-15T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "ÚLTIMAS!",
+     "sub": "SÓ RESTAM 2 UNIDADES",
+     "bg": "red",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Por que *últimas unidades* te faz [comprar?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "ESCASSEZ",
+     "bg": "pink"
+    },
+    "cap": "É o *efeito escassez*: o que parece raro parece mais [valioso.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "bulb",
+     "s": 3,
+     "pill": "PERGUNTE",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "teal"
+    },
+    "cap": "A dica: pergunte se você compraria *mesmo sem* o [aviso.]"
+   },
+   {
+    "id": "s4",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "candy",
+      "label": "POTE CHEIO"
+     },
+     "right": {
+      "icon": "candy",
+      "label": "QUASE VAZIO"
+     },
+     "win": "right",
+     "bg": "purple"
+    },
+    "cap": "Num estudo dos anos setenta, biscoitos de um pote *quase vazio* foram avaliados como [melhores.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "clock",
+     "s": 3,
+     "pill": "PRESSA",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "orange"
+    },
+    "cap": "Contadores e avisos de estoque criam *pressa*, e a pressa atrapalha a [decisão.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "x",
+       "PRESSA FALSA"
+      ],
+      [
+       "check",
+       "COMPARE PREÇOS"
+      ],
+      [
+       "clock",
+       "ESPERE UM POUCO"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Compare preços e lembre: quase sempre aparece outra [oferta.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *escassez* se você já caiu [nessa.]"
+   }
+  ]
+ },
+ {
+  "slug": "18_ceia_barata",
+  "title": "Como deixar a ceia de Natal mais barata? 3 truques #Shorts",
+  "caption": "Ceia de Natal sem rombo no orçamento: 3 truques 🎄\n\n1️⃣ Divida a ceia: cada família leva um prato.\n2️⃣ Compare o preço por quilo entre marcas e mercados.\n3️⃣ Compre agora o que não estraga, antes da correria da última semana.\n\n✅ Bônus: calcule a quantidade por pessoa para não sobrar comida\n\n💬 Qual prato não pode faltar na sua ceia?\n\nSegue o @grana8bit 🎮\n\n#ceiadenatal #natal #economia #educacaofinanceira #pixelart",
+  "caption_tiktok": "Ceia de Natal sem rombo no orçamento: 3 truques 🎄\n\n1️⃣ Divida a ceia: cada família leva um prato.\n2️⃣ Compare o preço por quilo entre marcas e mercados.\n3️⃣ Compre agora o que não estraga, antes da correria da última semana.\n\n✅ Bônus: calcule a quantidade por pessoa para não sobrar comida\n\n💬 Qual prato não pode faltar na sua ceia?\n\nSegue o @grana8bit3 🎮\n\n#ceiadenatal #natal #economia #educacaofinanceira #pixelart",
+  "tags": [
+   "ceia de natal",
+   "natal",
+   "economizar no mercado",
+   "orçamento",
+   "educação financeira"
+  ],
+  "quando": "2026-12-15T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "tree",
+     "s": 3,
+     "bg": "night"
+    },
+    "cap": "Como deixar a *ceia de Natal* mais [barata?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "TRUQUE 1",
+     "sub": "DIVIDA A CEIA",
+     "bg": "red",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Truque um: divida a ceia. Cada família leva um [prato.]"
+   },
+   {
+    "id": "s3",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "happy",
+     "pose": "wave",
+     "props": [
+      "people"
+     ],
+     "bg": "gold"
+    },
+    "cap": "Fica mais barato para todos e ninguém se mata na [cozinha.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "tag",
+     "s": 3,
+     "pill": "TRUQUE 2",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "blue"
+    },
+    "cap": "Truque dois: compare o *preço por quilo* entre marcas e [mercados.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "calendar",
+     "s": 3,
+     "pill": "TRUQUE 3",
+     "pc": [
+      60,
+      160,
+      90
+     ],
+     "bg": "teal"
+    },
+    "cap": "Truque três: compre agora o que *não estraga*, antes da correria da última [semana.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "LISTA FECHADA"
+      ],
+      [
+       "food",
+       "PORÇÃO CERTA"
+      ],
+      [
+       "x",
+       "SEM DESPERDÍCIO"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "E calcule a quantidade por pessoa para não sobrar [comida.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta qual prato não pode faltar na sua [ceia.]"
+   }
+  ]
+ },
+ {
+  "slug": "19_casa_de_apostas",
+  "title": "Por que a casa de apostas sempre ganha? #Shorts",
+  "caption": "Na aposta, a matemática joga do lado da casa 🎲\n\nToda aposta tem uma margem embutida: num cara ou coroa justo, quem acerta dobraria o valor, mas a casa paga um pouco menos. No longo prazo, essa diferença se repete e o dinheiro vai para a casa. O \"quase ganhei\" engana o cérebro e faz querer continuar.\n\nAposta não é renda nem investimento. Se virou problema, procure ajuda.\n\n💬 Você conhecia essa matemática das apostas?\n\nSegue o @grana8bit 🎮\n\n#apostas #bets #educacaofinanceira #matematica #pixelart",
+  "caption_tiktok": "Na aposta, a matemática joga do lado da casa 🎲\n\nToda aposta tem uma margem embutida: num cara ou coroa justo, quem acerta dobraria o valor, mas a casa paga um pouco menos. No longo prazo, essa diferença se repete e o dinheiro vai para a casa. O \"quase ganhei\" engana o cérebro e faz querer continuar.\n\nAposta não é renda nem investimento. Se virou problema, procure ajuda.\n\n💬 Você conhecia essa matemática das apostas?\n\nSegue o @grana8bit3 🎮\n\n#apostas #bets #educacaofinanceira #matematica #pixelart",
+  "tags": [
+   "apostas",
+   "bets",
+   "matemática",
+   "vantagem da casa",
+   "educação financeira",
+   "dívidas"
+  ],
+  "quando": "2026-12-16T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "dice",
+     "s": 3,
+     "bg": "purple"
+    },
+    "cap": "Por que a casa de apostas *sempre* [ganha?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "MATEMÁTICA",
+     "sub": "A VANTAGEM É DA CASA",
+     "bg": "night",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Por *matemática*: toda aposta tem uma vantagem embutida para a [casa.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "coin",
+     "s": 3,
+     "pill": "PAGA MENOS",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "blue"
+    },
+    "cap": "Num cara ou coroa justo, quem acerta dobraria o valor. A casa paga um pouco [menos.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "chartdown",
+     "s": 3,
+     "pill": "LONGO PRAZO",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "red"
+    },
+    "cap": "No longo prazo, essa diferença se repete e o dinheiro vai para a [casa.]"
+   },
+   {
+    "id": "s5",
+    "type": "brain",
+    "p": {
+     "pill": "QUASE GANHEI",
+     "bg": "pink"
+    },
+    "cap": "E o *quase ganhei* engana o cérebro e faz você querer [continuar.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "x",
+       "NÃO É RENDA"
+      ],
+      [
+       "warning",
+       "NÃO É INVESTIR"
+      ],
+      [
+       "people",
+       "PEÇA AJUDA"
+      ]
+     ],
+     "bg": "gray"
+    },
+    "cap": "Aposta não é renda. Se virou problema, peça [ajuda.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* e compartilha com quem precisa [ver.]"
+   }
+  ]
+ },
+ {
+  "slug": "20_cheiro_das_lojas",
+  "title": "Por que as lojas têm cheiro bom? #Shorts",
+  "caption": "Aquele cheirinho da loja não é por acaso 👃\n\nÉ marketing olfativo: o cheiro mexe direto com emoção e memória. Um ambiente agradável faz você ficar mais tempo e baixar a guarda — vale para o pão quentinho da padaria e para o perfume próprio da loja de roupas.\n\n✅ Entre sabendo o que vai comprar\n✅ Defina quanto pode gastar\n\n💬 Qual loja tem o cheiro mais viciante pra você?\n\nSegue o @grana8bit 🎮\n\n#marketingolfativo #psicologiadoconsumo #truquesdomercado #educacaofinanceira #pixelart",
+  "caption_tiktok": "Aquele cheirinho da loja não é por acaso 👃\n\nÉ marketing olfativo: o cheiro mexe direto com emoção e memória. Um ambiente agradável faz você ficar mais tempo e baixar a guarda — vale para o pão quentinho da padaria e para o perfume próprio da loja de roupas.\n\n✅ Entre sabendo o que vai comprar\n✅ Defina quanto pode gastar\n\n💬 Qual loja tem o cheiro mais viciante pra você?\n\nSegue o @grana8bit3 🎮\n\n#marketingolfativo #psicologiadoconsumo #truquesdomercado #educacaofinanceira #pixelart",
+  "tags": [
+   "marketing olfativo",
+   "truques das lojas",
+   "psicologia do consumo",
+   "compra por impulso",
+   "educação financeira"
+  ],
+  "quando": "2026-12-16T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "happy",
+     "props": [
+      "heart"
+     ],
+     "bg": "pink"
+    },
+    "cap": "Por que as lojas têm *cheiro* [bom?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "MEMÓRIA",
+     "bg": "purple"
+    },
+    "cap": "É *marketing olfativo*: o cheiro mexe direto com emoção e [memória.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "clock",
+     "s": 3,
+     "pill": "FICA MAIS",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "teal"
+    },
+    "cap": "Um ambiente agradável faz você *ficar mais* tempo e baixar a [guarda.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "food",
+     "s": 3,
+     "pill": "PÃO QUENTE",
+     "pc": [
+      240,
+      130,
+      60
+     ],
+     "bg": "orange"
+    },
+    "cap": "Padaria com cheiro de pão quente, loja de roupa com perfume [próprio.]"
+   },
+   {
+    "id": "s5",
+    "type": "no",
+    "p": {
+     "icon": "bag",
+     "pill": "SEM IMPULSO",
+     "bg": "night"
+    },
+    "cap": "A dica: percebeu que está curtindo demais o lugar? Volte para a [lista.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "ENTRE COM META"
+      ],
+      [
+       "clock",
+       "TEMPO CURTO"
+      ],
+      [
+       "x",
+       "SEM PASSEIO"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Entre sabendo o que vai comprar e quanto pode [gastar.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta qual loja tem o cheiro mais [viciante.]"
+   }
+  ]
+ },
+ {
+  "slug": "21_preco_por_quilo",
+  "title": "Por que olhar o preço por quilo? #Shorts",
+  "caption": "Mesmo preço, mesmo pacote… menos produto dentro 📦\n\nÉ a reduflação: a embalagem diminui e o preço continua igual. Na etiqueta da prateleira, olhe o preço por quilo ou por litro. No Brasil, a embalagem precisa avisar quando a quantidade diminui.\n\n✅ Compare o preço por quilo\n✅ Confira o peso antes de pegar\n(pesos do exemplo simulados)\n\n💬 Qual produto você percebeu que encolheu?\n\nSegue o @grana8bit 🎮\n\n#reduflacao #truquesdomercado #supermercado #educacaofinanceira #pixelart",
+  "caption_tiktok": "Mesmo preço, mesmo pacote… menos produto dentro 📦\n\nÉ a reduflação: a embalagem diminui e o preço continua igual. Na etiqueta da prateleira, olhe o preço por quilo ou por litro. No Brasil, a embalagem precisa avisar quando a quantidade diminui.\n\n✅ Compare o preço por quilo\n✅ Confira o peso antes de pegar\n(pesos do exemplo simulados)\n\n💬 Qual produto você percebeu que encolheu?\n\nSegue o @grana8bit3 🎮\n\n#reduflacao #truquesdomercado #supermercado #educacaofinanceira #pixelart",
+  "tags": [
+   "reduflação",
+   "preço por quilo",
+   "truques do mercado",
+   "supermercado",
+   "educação financeira",
+   "inflação"
+  ],
+  "quando": "2026-12-16T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "R$ POR KG?",
+     "sub": "OLHE A ETIQUETA",
+     "bg": "gold",
+     "color": [
+      255,
+      255,
+      255
+     ]
+    },
+    "cap": "Por que olhar o *preço por* [quilo?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "chartdown",
+     "s": 3,
+     "pill": "REDUFLAÇÃO",
+     "pc": [
+      200,
+      40,
+      60
+     ],
+     "bg": "red"
+    },
+    "cap": "Por causa da *reduflação*: a embalagem diminui e o preço continua [igual.]"
+   },
+   {
+    "id": "s3",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "bag",
+      "label": "500 G"
+     },
+     "right": {
+      "icon": "bag",
+      "label": "450 G"
+     },
+     "win": "left",
+     "bg": "blue"
+    },
+    "cap": "O pacote parece o mesmo, mas vem com *menos* [produto.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "tag",
+     "s": 3,
+     "pill": "R$ POR KG",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "teal"
+    },
+    "cap": "Na etiqueta da prateleira, olhe o preço por *quilo* ou por [litro.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "warning",
+     "s": 3,
+     "pill": "AVISO",
+     "pc": [
+      240,
+      130,
+      60
+     ],
+     "bg": "orange"
+    },
+    "cap": "No Brasil, a embalagem precisa *avisar* quando a quantidade [diminui.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "tag",
+       "COMPARE O QUILO"
+      ],
+      [
+       "bag",
+       "CONFIRA O PESO"
+      ],
+      [
+       "check",
+       "MENOR R$ POR KG"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Compare o preço por quilo e confira o peso antes de [pegar.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* pra fechar a semana de *truques do* [mercado.]"
+   }
+  ]
+ }
+]
