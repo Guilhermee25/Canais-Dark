@@ -5,3 +5,4 @@ voices.bin
 motor/saida/
 __pycache__/
 prev*.png
+motor/saida_log.txt
