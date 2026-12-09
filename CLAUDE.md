@@ -21,7 +21,13 @@ fica salvo aqui: sessões de nuvem são temporárias, o repositório não.
    com mensagem curta dizendo o que mudou. Se o push falhar, tente de novo; não perca trabalho.
 7. Escreva para o dono em português, curto e claro.
 
-## Agentes (prompts em `agentes/`)
+## Subagentes (`.claude/agents/`)
+Garimpeiro, analista-viral, analista-metricas, roteirista, checador-de-fatos, revisor, seo,
+diretor-de-arte, designer, narrador, editor, produtor, publicador. O orquestrador (sessão principal)
+os chama em sequência: garimpo → análise viral → pauta → roteiro → fatos → revisão → SEO →
+arte/edição → produção → aprovação do dono → publicação diária.
+
+## Roteiros detalhados de cada etapa (`agentes/`)
 | Agente | Quando | Arquivo |
 |---|---|---|
 | Analista | domingo | agentes/1-analista.md |
