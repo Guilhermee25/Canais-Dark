@@ -7,16 +7,19 @@
       "platformAccountId": "UC__CwWlZv20POf2RzD7mbNQ",
       "privacidade": "public",
       "categoryId": 27
-    }
-  },
-  "plataformas_pausadas": {
+    },
     "instagram": {
       "handle": "@grana8bit",
-      "platformAccountId": "29217930931221362"
+      "platformAccountId": "29217930931221362",
+      "legenda_handle": "@grana8bit"
     },
     "tiktok": {
       "handle": "@grana8bit3",
-      "platformAccountId": "_000srHeZVLL-H4yih8dM6vthXqBM2qqPted"
+      "platformAccountId": "_000srHeZVLL-H4yih8dM6vthXqBM2qqPted",
+      "legenda_handle": "@grana8bit3",
+      "privacyLevel": "PUBLIC_TO_EVERYONE",
+      "allowComment": true,
+      "musicUsageConfirmed": true
     }
   },
   "ritmo": {
