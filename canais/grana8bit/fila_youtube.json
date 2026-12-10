@@ -141,15 +141,17 @@
    "slug": "04_altura_dos_olhos",
    "titulo": "Por que as marcas disputam a altura dos olhos? #Shorts",
    "postId": "da3a91b9-b631-420f-8f3b-005f24f00eed",
-   "revision": "354b4316-8e2c72be-abdb8b16",
+   "revision": "195d49b2",
    "publicationId": "00c80415-8b8c-4fde-9e43-eb275e480c62",
    "ig_publicationId": "8565db18-b948-4959-8f77-0d5620faba1d",
    "tt_publicationId": "d22d2b22-d852-4982-b323-cd57995fdda9",
    "quando": "2026-12-11T07:30:00-03:00",
    "aprovado": true,
-   "status": "pendente",
+   "status": "enviado",
    "ig_tt_status": "agendado",
-   "aprovado_em": "2026-12-09"
+   "aprovado_em": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=NhmJcofy_IY",
+   "enviado_em": "2026-12-10"
   },
   {
    "n": 105,
@@ -157,15 +159,17 @@
    "slug": "05_cheque_especial",
    "titulo": "Por que o cheque especial é uma armadilha? #Shorts",
    "postId": "7afc70c9-0710-4887-88af-9bbe2ab0e17e",
-   "revision": "49b5c02e-70939db6-c7611ae4",
+   "revision": "e43ab5d9",
    "publicationId": "f4e4c9a9-e7d1-4994-baaa-9372807c2e57",
    "ig_publicationId": "3e24456e-d069-4af8-9c74-3aec08a8091e",
    "tt_publicationId": "7674f79c-f2f7-4faa-aefe-14f1313c8e29",
    "quando": "2026-12-11T12:30:00-03:00",
    "aprovado": true,
-   "status": "pendente",
+   "status": "enviado",
    "ig_tt_status": "agendado",
-   "aprovado_em": "2026-12-09"
+   "aprovado_em": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=nOeMuwcmE78",
+   "enviado_em": "2026-12-10"
   },
   {
    "n": 106,
@@ -173,15 +177,17 @@
    "slug": "06_compra_triste",
    "titulo": "Por que a gente compra quando está triste? #Shorts",
    "postId": "aa723aae-5bfb-41d6-9e11-4fd257a7a780",
-   "revision": "02f5a43a-0e3ddb07-8714c0bd",
+   "revision": "eb49ba36",
    "publicationId": "c67dd598-9c2c-41fe-ad19-b5258851a7c3",
    "ig_publicationId": "51471d1f-01e8-48ca-9a6b-717847ffc20f",
    "tt_publicationId": "c450c759-4a8d-4b74-a980-1e7e4ea7d01a",
    "quando": "2026-12-11T20:30:00-03:00",
    "aprovado": true,
-   "status": "pendente",
+   "status": "enviado",
    "ig_tt_status": "agendado",
-   "aprovado_em": "2026-12-09"
+   "aprovado_em": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=isJDdldDGb8",
+   "enviado_em": "2026-12-10"
   },
   {
    "n": 107,
