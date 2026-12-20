@@ -1,180 +1,285 @@
 {
- "_como_usar": "Todo tema já produzido, para o Pesquisador não repetir. Acrescente ao final a cada semana.",
- "temas": [
-  {
-   "semana": "2026-12-01",
-   "tema": "Inflação do estilo de vida",
-   "youtube": "https://www.youtube.com/watch?v=by429dRmaMk"
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Pagar só o mínimo do cartão (rotativo)",
-   "youtube": "https://www.youtube.com/watch?v=LeD3i1jfz0c"
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "O erro do 13º salário",
-   "youtube": "https://www.youtube.com/watch?v=U5ZKNyWdgJs"
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "A pegadinha do parcelado sem juros",
-   "youtube": "https://www.youtube.com/watch?v=Ta2hXEbiyP0"
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Regra 50-30-20",
-   "youtube": "https://www.youtube.com/watch?v=Q1Pg-7mF2DY"
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Doce do lado do caixa (compra por impulso)",
-   "youtube": "https://www.youtube.com/watch?v=SpobVrtgrXc"
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Guardar R$10 por dia",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Cartão faz gastar mais (dor de pagar, estudo MIT)",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Reserva de emergência",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Ancoragem de preço (de R$199 por R$99)",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Juros compostos (bola de neve)",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Preços terminados em ,99",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Como não começar janeiro endividado",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-01",
-   "tema": "Efeito Diderot",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que o leite fica no fundo do mercado?",
-   "youtube": "https://www.youtube.com/watch?v=cjj92gGTdMA"
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que você gasta mais em dezembro?",
-   "youtube": "https://www.youtube.com/watch?v=D1h6E3r0VpE"
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que o carrinho do mercado é tão grande?",
-   "youtube": "https://www.youtube.com/watch?v=O93ep03OK6o"
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que os produtos caros ficam na altura dos olhos?",
-   "youtube": "https://www.youtube.com/watch?v=NhmJcofy_IY"
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que o cheque especial é uma armadilha?",
-   "youtube": "https://www.youtube.com/watch?v=nOeMuwcmE78"
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que a gente compra quando está triste?",
-   "youtube": "https://www.youtube.com/watch?v=isJDdldDGb8"
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que o mercado toca música lenta?",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que o frete grátis faz você gastar mais?",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Amigo secreto sem estourar o orçamento",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que o 'leve 3 pague 2' nem sempre compensa?",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que a promoção de Natal pode enganar?",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que as assinaturas esquecidas drenam seu salário?",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que a pipoca média existe? (efeito isca)",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que é tão difícil guardar dinheiro? (viés do presente)",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "A regra das 24 horas antes de comprar",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que o mercado muda os produtos de lugar?",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que 'últimas unidades' te faz comprar? (escassez)",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Ceia de Natal mais barata: 3 truques",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que a casa de apostas sempre ganha?",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que as lojas têm cheiro bom? (marketing olfativo)",
-   "youtube": null
-  },
-  {
-   "semana": "2026-12-10",
-   "tema": "Por que olhar o preço por quilo? (reduflação)",
-   "youtube": null
-  }
- ]
+  "_como_usar": "Todo tema já produzido, para o Pesquisador não repetir. Acrescente ao final a cada semana.",
+  "temas": [
+    {
+      "semana": "2026-12-01",
+      "tema": "Inflação do estilo de vida",
+      "youtube": "https://www.youtube.com/watch?v=by429dRmaMk"
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Pagar só o mínimo do cartão (rotativo)",
+      "youtube": "https://www.youtube.com/watch?v=LeD3i1jfz0c"
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "O erro do 13º salário",
+      "youtube": "https://www.youtube.com/watch?v=U5ZKNyWdgJs"
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "A pegadinha do parcelado sem juros",
+      "youtube": "https://www.youtube.com/watch?v=Ta2hXEbiyP0"
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Regra 50-30-20",
+      "youtube": "https://www.youtube.com/watch?v=Q1Pg-7mF2DY"
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Doce do lado do caixa (compra por impulso)",
+      "youtube": "https://www.youtube.com/watch?v=SpobVrtgrXc"
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Guardar R$10 por dia",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Cartão faz gastar mais (dor de pagar, estudo MIT)",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Reserva de emergência",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Ancoragem de preço (de R$199 por R$99)",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Juros compostos (bola de neve)",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Preços terminados em ,99",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Como não começar janeiro endividado",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-01",
+      "tema": "Efeito Diderot",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que o leite fica no fundo do mercado?",
+      "youtube": "https://www.youtube.com/watch?v=cjj92gGTdMA"
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que você gasta mais em dezembro?",
+      "youtube": "https://www.youtube.com/watch?v=D1h6E3r0VpE"
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que o carrinho do mercado é tão grande?",
+      "youtube": "https://www.youtube.com/watch?v=O93ep03OK6o"
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que os produtos caros ficam na altura dos olhos?",
+      "youtube": "https://www.youtube.com/watch?v=NhmJcofy_IY"
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que o cheque especial é uma armadilha?",
+      "youtube": "https://www.youtube.com/watch?v=nOeMuwcmE78"
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que a gente compra quando está triste?",
+      "youtube": "https://www.youtube.com/watch?v=isJDdldDGb8"
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que o mercado toca música lenta?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que o frete grátis faz você gastar mais?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Amigo secreto sem estourar o orçamento",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que o 'leve 3 pague 2' nem sempre compensa?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que a promoção de Natal pode enganar?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que as assinaturas esquecidas drenam seu salário?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que a pipoca média existe? (efeito isca)",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que é tão difícil guardar dinheiro? (viés do presente)",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "A regra das 24 horas antes de comprar",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que o mercado muda os produtos de lugar?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que 'últimas unidades' te faz comprar? (escassez)",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Ceia de Natal mais barata: 3 truques",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que a casa de apostas sempre ganha?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que as lojas têm cheiro bom? (marketing olfativo)",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-10",
+      "tema": "Por que olhar o preço por quilo? (reduflação)",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Você compra mais quando está com fome?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Por que dividir a conta faz todo mundo gastar mais?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "O truque do \"compre junto\" nas lojas online",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Presente de última hora sai mais caro?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Por que a loja deixa você testar em casa?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Empréstimo pra pagar o Natal: a conta que ninguém faz",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Por que as frutas ficam na entrada do mercado?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Dinheiro extra some mais rápido?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Nunca aceite o cartão da loja sem saber disso",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Por que os brinquedos ficam na altura das crianças?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Por que fila atrai mais fila?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Quanto custa um cafezinho por dia em um ano?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Por que a gente valoriza o que montou sozinho?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "A taxa que só aparece no final da compra",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Método dos envelopes em 30 segundos",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "A loja é obrigada a trocar seu presente?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "A tarifa do banco que você esquece que paga",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Cashback: você ganha ou gasta mais?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Por que você desiste das metas em janeiro?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Por que a corrida de app fica mais cara na virada?",
+      "youtube": null
+    },
+    {
+      "semana": "2026-12-21",
+      "tema": "Compre agora, pague depois: o lado que ninguém mostra",
+      "youtube": null
+    }
+  ]
 }

@@ -20,8 +20,8 @@ Visualizações de Shorts não contam como horas de exibição. Por isso a estei
 ## Marcos e indicadores (o Analista atualiza toda semana)
 | Marco | Meta | Como medir |
 |---|---|---|
-| Esteira estável | 4 semanas sem falha de publicação | fila_youtube.json |
-| 100 inscritos | jan/2027 | YouTube (Windsor) |
+| Esteira estável | 4 semanas sem falha de publicação — **0/4 (20/12): YouTube da semana 2 parado (itens 107–121 aguardando decisão do dono)** | fila_youtube.json |
+| 100 inscritos | jan/2027 — **8 em 20/12** | YouTube (Windsor) |
 | 500 inscritos | mar/2027 | YouTube (Windsor) |
 | 1.000 inscritos | 1º semestre 2027 | YouTube (Windsor) |
 | 10M views Shorts / 90 dias **ou** 4.000 h | 2027 | YouTube Studio |
