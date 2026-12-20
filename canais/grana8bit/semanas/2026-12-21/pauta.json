@@ -1,0 +1,233 @@
+[
+ {
+  "n": 1,
+  "dia": "2026-12-21",
+  "hora": "07:30",
+  "tema": "Fazer compras com fome (estudo PNAS 2015)",
+  "linha": "mente gastadora",
+  "teste": false,
+  "por_que": "Linha emocional (campeã da semana 2) + estudo real; gancho com \"Você\".",
+  "quando": "2026-12-21T07:30:00-03:00",
+  "titulo": "Você compra mais quando está com fome? #Shorts"
+ },
+ {
+  "n": 2,
+  "dia": "2026-12-21",
+  "hora": "12:30",
+  "tema": "Dividir a conta faz gastar mais (Gneezy 2004)",
+  "linha": "mente gastadora / sazonal",
+  "teste": false,
+  "por_que": "Sazonal (confraternizações) com estudo real e situação do dia a dia.",
+  "quando": "2026-12-21T12:30:00-03:00",
+  "titulo": "Por que dividir a conta faz todo mundo gastar mais? #Shorts"
+ },
+ {
+  "n": 3,
+  "dia": "2026-12-21",
+  "hora": "20:30",
+  "tema": "O \"compre junto\" das lojas online",
+  "linha": "truques de loja",
+  "teste": false,
+  "por_que": "Gancho \"O truque\" (variação), objeto concreto, loja online.",
+  "quando": "2026-12-21T20:30:00-03:00",
+  "titulo": "O truque do \"compre junto\" nas lojas online #Shorts"
+ },
+ {
+  "n": 4,
+  "dia": "2026-12-22",
+  "hora": "07:30",
+  "tema": "Presente de última hora sai mais caro",
+  "linha": "hábito / sazonal",
+  "teste": false,
+  "por_que": "Sazonal 22/12 (2 dias antes do Natal), dica prática.",
+  "quando": "2026-12-22T07:30:00-03:00",
+  "titulo": "Presente de última hora sai mais caro? #Shorts"
+ },
+ {
+  "n": 5,
+  "dia": "2026-12-22",
+  "hora": "12:30",
+  "tema": "Efeito dotação: por que a loja deixa testar em casa",
+  "linha": "mente gastadora",
+  "teste": false,
+  "por_que": "Psicologia + objeto concreto; estudo clássico real. Distinto do frete grátis (semana 2).",
+  "quando": "2026-12-22T12:30:00-03:00",
+  "titulo": "Por que a loja deixa você testar em casa? #Shorts"
+ },
+ {
+  "n": 6,
+  "dia": "2026-12-22",
+  "hora": "20:30",
+  "tema": "Empréstimo para pagar o Natal (simulação)",
+  "linha": "dívidas como história",
+  "teste": true,
+  "por_que": "TESTE: dívida contada como conta passo a passo (formato \"faz a conta\"), em vez de \"por que X é armadilha\".",
+  "quando": "2026-12-22T20:30:00-03:00",
+  "titulo": "Empréstimo pra pagar o Natal: a conta que ninguém faz #Shorts"
+ },
+ {
+  "n": 7,
+  "dia": "2026-12-23",
+  "hora": "07:30",
+  "tema": "Frutas e verduras na entrada do mercado",
+  "linha": "truques do mercado",
+  "teste": false,
+  "por_que": "Série \"Truques do mercado\" (top da semana 2).",
+  "quando": "2026-12-23T07:30:00-03:00",
+  "titulo": "Por que as frutas ficam na entrada do mercado? #Shorts"
+ },
+ {
+  "n": 8,
+  "dia": "2026-12-23",
+  "hora": "12:30",
+  "tema": "Contabilidade mental: dinheiro \"extra\" some rápido",
+  "linha": "mente gastadora",
+  "teste": false,
+  "por_que": "Psicologia com nome de pesquisador; gancho curto sem \"Por que\" no início.",
+  "quando": "2026-12-23T12:30:00-03:00",
+  "titulo": "Dinheiro extra some mais rápido? #Shorts"
+ },
+ {
+  "n": 9,
+  "dia": "2026-12-23",
+  "hora": "20:30",
+  "tema": "Cartão de loja e juros do rotativo",
+  "linha": "dívidas como história",
+  "teste": false,
+  "por_que": "Dívida como alerta prático (gancho \"Nunca\"), fato legal real (Lei 14.690/2023).",
+  "quando": "2026-12-23T20:30:00-03:00",
+  "titulo": "Nunca aceite o cartão da loja sem saber disso #Shorts"
+ },
+ {
+  "n": 10,
+  "dia": "2026-12-24",
+  "hora": "07:30",
+  "tema": "Brinquedos na altura das crianças",
+  "linha": "truques de loja / sazonal",
+  "teste": false,
+  "por_que": "Sazonal 24/12 + série truques de loja; título \"Por que\" com objeto concreto.",
+  "quando": "2026-12-24T07:30:00-03:00",
+  "titulo": "Por que os brinquedos ficam na altura das crianças? #Shorts"
+ },
+ {
+  "n": 11,
+  "dia": "2026-12-24",
+  "hora": "12:30",
+  "tema": "Prova social: fila atrai fila",
+  "linha": "mente gastadora",
+  "teste": false,
+  "por_que": "Psicologia social com cena cotidiana; dia de compras de véspera.",
+  "quando": "2026-12-24T12:30:00-03:00",
+  "titulo": "Por que fila atrai mais fila? #Shorts"
+ },
+ {
+  "n": 12,
+  "dia": "2026-12-24",
+  "hora": "20:30",
+  "tema": "Quanto custa um cafezinho por dia em um ano (simulação)",
+  "linha": "curiosidade / simulação",
+  "teste": false,
+  "por_que": "Gancho \"Quanto custa\" (variação), simulação simples com aviso.",
+  "quando": "2026-12-24T20:30:00-03:00",
+  "titulo": "Quanto custa um cafezinho por dia em um ano? #Shorts"
+ },
+ {
+  "n": 13,
+  "dia": "2026-12-25",
+  "hora": "07:30",
+  "tema": "Efeito IKEA (Norton, Mochon e Ariely 2012)",
+  "linha": "curiosidade / mente gastadora",
+  "teste": false,
+  "por_que": "Curiosidade leve para o dia de Natal (feed mais calmo).",
+  "quando": "2026-12-25T07:30:00-03:00",
+  "titulo": "Por que a gente valoriza o que montou sozinho? #Shorts"
+ },
+ {
+  "n": 14,
+  "dia": "2026-12-25",
+  "hora": "12:30",
+  "tema": "Taxas que só aparecem no fim da compra (drip pricing)",
+  "linha": "mente gastadora",
+  "teste": false,
+  "por_que": "Gancho com número logo no início (cena count), estudo real.",
+  "quando": "2026-12-25T12:30:00-03:00",
+  "titulo": "A taxa que só aparece no final da compra #Shorts"
+ },
+ {
+  "n": 15,
+  "dia": "2026-12-25",
+  "hora": "20:30",
+  "tema": "Método dos envelopes (passo a passo)",
+  "linha": "hábito prático",
+  "teste": true,
+  "por_que": "TESTE: formato tutorial em passos numerados (\"em 30 segundos\" foi bem na semana 1, com 95% de retenção).",
+  "quando": "2026-12-25T20:30:00-03:00",
+  "titulo": "Método dos envelopes em 30 segundos #Shorts"
+ },
+ {
+  "n": 16,
+  "dia": "2026-12-26",
+  "hora": "07:30",
+  "tema": "Troca de presente: o que diz o CDC",
+  "linha": "direitos do consumidor / sazonal",
+  "teste": false,
+  "por_que": "Sazonal 26/12 (dia de trocas), utilidade alta, fatos do CDC.",
+  "quando": "2026-12-26T07:30:00-03:00",
+  "titulo": "A loja é obrigada a trocar seu presente? #Shorts"
+ },
+ {
+  "n": 17,
+  "dia": "2026-12-26",
+  "hora": "12:30",
+  "tema": "Tarifa bancária e serviços essenciais gratuitos",
+  "linha": "hábito prático",
+  "teste": false,
+  "por_que": "Troca: liquidação pós-Natal ficaria parecida com \"promoção de Natal\" (semana 2). Hábito prático com fato regulatório.",
+  "quando": "2026-12-26T12:30:00-03:00",
+  "titulo": "A tarifa do banco que você esquece que paga #Shorts"
+ },
+ {
+  "n": 18,
+  "dia": "2026-12-26",
+  "hora": "20:30",
+  "tema": "Cashback: ganha ou gasta mais",
+  "linha": "mente gastadora",
+  "teste": false,
+  "por_que": "Psicologia + dinheiro, situação muito comum no Brasil.",
+  "quando": "2026-12-26T20:30:00-03:00",
+  "titulo": "Cashback: você ganha ou gasta mais? #Shorts"
+ },
+ {
+  "n": 19,
+  "dia": "2026-12-27",
+  "hora": "07:30",
+  "tema": "Efeito recomeço e metas de Ano Novo (Dai, Milkman e Riis 2014)",
+  "linha": "hábito prático / sazonal",
+  "teste": false,
+  "por_que": "Sazonal pré-Ano Novo, estudo real, dica concreta.",
+  "quando": "2026-12-27T07:30:00-03:00",
+  "titulo": "Por que você desiste das metas em janeiro? #Shorts"
+ },
+ {
+  "n": 20,
+  "dia": "2026-12-27",
+  "hora": "12:30",
+  "tema": "Preço dinâmico na virada do ano",
+  "linha": "curiosidade / sazonal",
+  "teste": true,
+  "por_que": "TESTE: tema de economia (oferta e demanda) com gancho sazonal, fora do mercado.",
+  "quando": "2026-12-27T12:30:00-03:00",
+  "titulo": "Por que a corrida de app fica mais cara na virada? #Shorts"
+ },
+ {
+  "n": 21,
+  "dia": "2026-12-27",
+  "hora": "20:30",
+  "tema": "\"Compre agora, pague depois\" e parcelamento sem cartão",
+  "linha": "dívidas como história",
+  "teste": false,
+  "por_que": "Dívida como história, ligada a janeiro (fatura pós-festas).",
+  "quando": "2026-12-27T20:30:00-03:00",
+  "titulo": "Compre agora, pague depois: o lado que ninguém mostra #Shorts"
+ }
+]

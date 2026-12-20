@@ -1,0 +1,2405 @@
+[
+ {
+  "slug": "01_fome_no_mercado",
+  "title": "Você compra mais quando está com fome? #Shorts",
+  "caption": "Ir ao mercado de barriga vazia pesa no bolso 🍔\n\nUm estudo publicado na revista PNAS em 2015 (Xu, Schwarz e Wyer) mostrou que pessoas com fome pegaram mais itens, até coisas que nem são comida, como clipes de papel. Numa loja de departamentos, quem saiu com mais fome também gastou mais.\n\n✅ Coma antes de sair\n✅ Leve lista\n\n💬 Você já foi ao mercado com fome e se arrependeu?\n\nSegue o @grana8bit 🎮\n\n#compraporimpulso #psicologiadoconsumo #supermercado #educacaofinanceira #pixelart",
+  "caption_tiktok": "Ir ao mercado de barriga vazia pesa no bolso 🍔\n\nUm estudo publicado na revista PNAS em 2015 (Xu, Schwarz e Wyer) mostrou que pessoas com fome pegaram mais itens, até coisas que nem são comida, como clipes de papel. Numa loja de departamentos, quem saiu com mais fome também gastou mais.\n\n✅ Coma antes de sair\n✅ Leve lista\n\n💬 Você já foi ao mercado com fome e se arrependeu?\n\nSegue o @grana8bit3 🎮\n\n#compraporimpulso #psicologiadoconsumo #supermercado #educacaofinanceira #pixelart",
+  "tags": [
+   "compra por impulso",
+   "psicologia do consumo",
+   "supermercado",
+   "fome",
+   "educação financeira"
+  ],
+  "quando": "2026-12-21T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "sad",
+     "pose": "normal",
+     "bg": "orange",
+     "props": [
+      "food"
+     ]
+    },
+    "cap": "Você *compra* mais quando está com [fome?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "bulb",
+     "s": 3,
+     "pill": "ESTUDO",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "night"
+    },
+    "cap": "Sim. Um estudo de dois mil e quinze testou exatamente [isso.]"
+   },
+   {
+    "id": "s3",
+    "type": "brain",
+    "p": {
+     "pill": "MODO PEGAR",
+     "bg": "purple"
+    },
+    "cap": "Com fome, o cérebro entra no modo *pegar*, e não só [comida.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "bag",
+     "s": 3,
+     "pill": "ATÉ CLIPES",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "pink"
+    },
+    "cap": "Quem estava com fome levou mais itens, até *clipes* de [papel.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "wallet",
+     "s": 3,
+     "pill": "GASTOU MAIS",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "red"
+    },
+    "cap": "E na loja, quem saiu mais faminto também gastou [mais.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "food",
+       "COMA ANTES"
+      ],
+      [
+       "check",
+       "LEVE LISTA"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "A dica: coma *antes* de sair e leve a [lista.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit*: todo dia um truque novo pro seu [bolso.]"
+   }
+  ]
+ },
+ {
+  "slug": "02_dividir_a_conta",
+  "title": "Por que dividir a conta faz todo mundo gastar mais? #Shorts",
+  "caption": "Confraternização de fim de ano com conta dividida? Cuidado 🍕\n\nNum experimento publicado no Economic Journal em 2004 (Gneezy, Haruvy e Yafe), grupos que iam dividir a conta igualmente pediram mais do que quando cada um pagava o seu. Se o custo extra é dividido por todos, ninguém sente o próprio exagero.\n\n✅ Combine antes: cada um paga o que consumiu\n✅ Ou defina um valor por pessoa\n\n💬 Na sua turma, divide igual ou cada um paga o seu?\n\nSegue o @grana8bit 🎮\n\n#dividiraconta #confraternizacao #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "caption_tiktok": "Confraternização de fim de ano com conta dividida? Cuidado 🍕\n\nNum experimento publicado no Economic Journal em 2004 (Gneezy, Haruvy e Yafe), grupos que iam dividir a conta igualmente pediram mais do que quando cada um pagava o seu. Se o custo extra é dividido por todos, ninguém sente o próprio exagero.\n\n✅ Combine antes: cada um paga o que consumiu\n✅ Ou defina um valor por pessoa\n\n💬 Na sua turma, divide igual ou cada um paga o seu?\n\nSegue o @grana8bit3 🎮\n\n#dividiraconta #confraternizacao #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "tags": [
+   "dividir a conta",
+   "confraternização",
+   "psicologia do consumo",
+   "educação financeira",
+   "economia comportamental"
+  ],
+  "quando": "2026-12-21T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "DIVIDIR?",
+     "sub": "A CONTA DO BAR",
+     "bg": "night",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Por que dividir a *conta* faz todo mundo gastar [mais?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "people",
+     "s": 3,
+     "pill": "EXPERIMENTO",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "blue"
+    },
+    "cap": "Um experimento de dois mil e quatro comparou dois [grupos.]"
+   },
+   {
+    "id": "s3",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "people",
+      "label": "DIVIDE"
+     },
+     "right": {
+      "icon": "wallet",
+      "label": "CADA UM"
+     },
+     "win": "right",
+     "bg": "teal"
+    },
+    "cap": "Quem ia *dividir* igual pediu mais do que quem pagava o [seu.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "CUSTO DILUÍDO",
+     "bg": "purple"
+    },
+    "cap": "O motivo: o seu exagero sai mais *barato*, porque todo mundo [paga.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "fire",
+     "s": 3,
+     "pill": "CONTA ALTA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "red"
+    },
+    "cap": "E se todos pensam assim, a conta da mesa [explode.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "wallet",
+       "CADA UM O SEU"
+      ],
+      [
+       "tag",
+       "VALOR FIXO"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Combine antes: cada um paga o *seu*, ou um valor por [pessoa.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Marca aquele *amigo* que sempre pede mais na [conta.]"
+   }
+  ]
+ },
+ {
+  "slug": "03_compre_junto",
+  "title": "O truque do \"compre junto\" nas lojas online #Shorts",
+  "caption": "Foi comprar um fone e saiu com capinha, cabo e película? 🛒\n\nAs lojas online mostram \"compre junto\" e \"quem comprou também levou\" para aumentar o valor do carrinho. Parece ajuda, mas o objetivo é vender mais um item.\n\n✅ Antes de clicar, pergunte: eu ia comprar isso se não aparecesse aqui?\n✅ Volte ao carrinho e revise antes de pagar\n\n💬 Qual foi o \"compre junto\" que te pegou?\n\nSegue o @grana8bit 🎮\n\n#comprejunto #comprasonline #compraporimpulso #educacaofinanceira #pixelart",
+  "caption_tiktok": "Foi comprar um fone e saiu com capinha, cabo e película? 🛒\n\nAs lojas online mostram \"compre junto\" e \"quem comprou também levou\" para aumentar o valor do carrinho. Parece ajuda, mas o objetivo é vender mais um item.\n\n✅ Antes de clicar, pergunte: eu ia comprar isso se não aparecesse aqui?\n✅ Volte ao carrinho e revise antes de pagar\n\n💬 Qual foi o \"compre junto\" que te pegou?\n\nSegue o @grana8bit3 🎮\n\n#comprejunto #comprasonline #compraporimpulso #educacaofinanceira #pixelart",
+  "tags": [
+   "compre junto",
+   "lojas online",
+   "compra por impulso",
+   "psicologia do consumo",
+   "educação financeira"
+  ],
+  "quando": "2026-12-21T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "phone",
+     "s": 3,
+     "pill": "COMPRE JUNTO",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "sky"
+    },
+    "cap": "O truque do *compre junto* nas lojas [online.]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "n",
+     "pose": "think",
+     "bg": "blue",
+     "props": [
+      "cart"
+     ]
+    },
+    "cap": "Você vai comprar *um* fone e a loja sugere mais [três.]"
+   },
+   {
+    "id": "s3",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "tag",
+       "CAPINHA"
+      ],
+      [
+       "bolt",
+       "CABO"
+      ],
+      [
+       "phone",
+       "PELÍCULA"
+      ]
+     ],
+     "bg": "purple"
+    },
+    "cap": "Capinha, cabo, película. Tudo com um [clique.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "CARRINHO MAIOR",
+     "bg": "purple"
+    },
+    "cap": "Parece ajuda, mas o objetivo é *aumentar* o seu [carrinho.]"
+   },
+   {
+    "id": "s5",
+    "type": "count",
+    "p": {
+     "from": 100,
+     "to": 180,
+     "prefix": "R$ ",
+     "label": "SIMULAÇÃO",
+     "bg": "night",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "Um fone de cem reais vira uma compra de cento e [oitenta.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "n",
+     "pose": "point",
+     "bg": "green"
+    },
+    "cap": "A pergunta: eu ia *comprar* isso se não aparecesse na [tela?]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* pra não cair no próximo [truque.]"
+   }
+  ]
+ },
+ {
+  "slug": "04_presente_ultima_hora",
+  "title": "Presente de última hora sai mais caro? #Shorts",
+  "caption": "Faltam 2 dias pro Natal e ainda falta presente? 🎁\n\nCom pressa, a gente compara menos preço, paga frete expresso e aceita a primeira opção. Não é que a loja aumente o preço só pra você: é a pressa que tira o seu poder de escolha.\n\n✅ Defina um valor máximo antes de sair\n✅ Compare pelo menos 2 lojas\n✅ Um presente simples e bem pensado vale mais que um caro e corrido\n\n💬 Você é do time que compra presente na véspera?\n\nSegue o @grana8bit 🎮\n\n#presentedenatal #natal #compraporimpulso #educacaofinanceira #pixelart",
+  "caption_tiktok": "Faltam 2 dias pro Natal e ainda falta presente? 🎁\n\nCom pressa, a gente compara menos preço, paga frete expresso e aceita a primeira opção. Não é que a loja aumente o preço só pra você: é a pressa que tira o seu poder de escolha.\n\n✅ Defina um valor máximo antes de sair\n✅ Compare pelo menos 2 lojas\n✅ Um presente simples e bem pensado vale mais que um caro e corrido\n\n💬 Você é do time que compra presente na véspera?\n\nSegue o @grana8bit3 🎮\n\n#presentedenatal #natal #compraporimpulso #educacaofinanceira #pixelart",
+  "tags": [
+   "presente de natal",
+   "compras de natal",
+   "compra por impulso",
+   "educação financeira",
+   "natal"
+  ],
+  "quando": "2026-12-22T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "gift",
+     "s": 3,
+     "pill": "ÚLTIMA HORA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "red"
+    },
+    "cap": "Presente de *última hora* sai mais [caro?]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "sad",
+     "pose": "shrug",
+     "bg": "orange",
+     "props": [
+      "clock"
+     ]
+    },
+    "cap": "Muitas vezes sim, e a culpa é da [pressa.]"
+   },
+   {
+    "id": "s3",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "x",
+       "SEM COMPARAR"
+      ],
+      [
+       "car",
+       "FRETE EXPRESSO"
+      ],
+      [
+       "tag",
+       "1ª OPÇÃO"
+      ]
+     ],
+     "bg": "night"
+    },
+    "cap": "Com pressa, você compara menos e paga frete [expresso.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "PRESSA",
+     "bg": "purple"
+    },
+    "cap": "E aceita a *primeira* opção que aparece na [frente.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "target",
+     "s": 3,
+     "pill": "TETO",
+     "pc": [
+      60,
+      190,
+      110
+     ],
+     "bg": "teal"
+    },
+    "cap": "A dica: defina um *valor máximo* antes de [sair.]"
+   },
+   {
+    "id": "s6",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "bag",
+      "label": "LOJA A"
+     },
+     "right": {
+      "icon": "bag",
+      "label": "LOJA B"
+     },
+     "win": "left",
+     "bg": "sky"
+    },
+    "cap": "E compare pelo menos *duas* lojas antes de [pagar.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *véspera* se você também deixa pra última [hora.]"
+   }
+  ]
+ },
+ {
+  "slug": "05_efeito_dotacao",
+  "title": "Por que a loja deixa você testar em casa? #Shorts",
+  "caption": "Teste grátis, \"leve e devolva se não gostar\"… por que as lojas fazem isso? 🤔\n\nO nome é efeito dotação: a gente dá mais valor ao que já é nosso. No experimento clássico de Kahneman, Knetsch e Thaler (1990), quem ganhou uma caneca pedia cerca do dobro para vendê-la do que os outros aceitavam pagar.\nDepois que o produto está na sua casa, devolver parece perder algo.\n\n✅ Marque na agenda o fim do teste\n✅ Decida como se ainda não fosse seu\n\n💬 Você já ficou com algo só pra não ter o trabalho de devolver?\n\nSegue o @grana8bit 🎮\n\n#efeitodotacao #testegratis #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "caption_tiktok": "Teste grátis, \"leve e devolva se não gostar\"… por que as lojas fazem isso? 🤔\n\nO nome é efeito dotação: a gente dá mais valor ao que já é nosso. No experimento clássico de Kahneman, Knetsch e Thaler (1990), quem ganhou uma caneca pedia cerca do dobro para vendê-la do que os outros aceitavam pagar.\nDepois que o produto está na sua casa, devolver parece perder algo.\n\n✅ Marque na agenda o fim do teste\n✅ Decida como se ainda não fosse seu\n\n💬 Você já ficou com algo só pra não ter o trabalho de devolver?\n\nSegue o @grana8bit3 🎮\n\n#efeitodotacao #testegratis #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "tags": [
+   "efeito dotação",
+   "teste grátis",
+   "psicologia do consumo",
+   "economia comportamental",
+   "educação financeira"
+  ],
+  "quando": "2026-12-22T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "n",
+     "pose": "think",
+     "bg": "teal",
+     "props": [
+      "gift"
+     ]
+    },
+    "cap": "Por que a loja deixa você *testar* em [casa?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "EFEITO DOTAÇÃO",
+     "bg": "purple"
+    },
+    "cap": "Por causa do *efeito dotação*: o que é nosso parece valer [mais.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "coffee",
+     "s": 3,
+     "pill": "A CANECA",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "orange"
+    },
+    "cap": "Num experimento famoso, pessoas ganharam uma [caneca.]"
+   },
+   {
+    "id": "s4",
+    "type": "bars",
+    "p": {
+     "items": [
+      [
+       "COMPRAR",
+       100,
+       [
+        70,
+        140,
+        240
+       ]
+      ],
+      [
+       "VENDER",
+       200,
+       [
+        255,
+        90,
+        90
+       ],
+       "2X"
+      ]
+     ],
+     "bg": "night"
+    },
+    "cap": "E pediam cerca do *dobro* pra vender o que os outros pagariam por [ela.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "house",
+     "s": 3,
+     "pill": "JÁ É MEU",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "pink"
+    },
+    "cap": "Com o produto em casa, devolver parece *perder* [algo.]"
+   },
+   {
+    "id": "s6",
+    "type": "icon",
+    "p": {
+     "icon": "calendar",
+     "s": 3,
+     "pill": "DECIDA FRIO",
+     "pc": [
+      60,
+      190,
+      110
+     ],
+     "bg": "green"
+    },
+    "cap": "A dica: decida como se o produto ainda *não* fosse [seu.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit*: todo dia um truque da sua [cabeça.]"
+   }
+  ]
+ },
+ {
+  "slug": "06_emprestimo_natal",
+  "title": "Empréstimo pra pagar o Natal: a conta que ninguém faz #Shorts",
+  "caption": "Pegar empréstimo pra fechar as contas do Natal? Faça esta conta antes 🧮\n\nSimulação: R$ 1.000 em 12 parcelas, com juros de 5% ao mês, viram 12 parcelas de cerca de R$ 113, ou seja, perto de R$ 1.350 no total (valores simulados, sem IOF e tarifas).\nE a última parcela chega lá pelo Natal seguinte.\n\n✅ Olhe o custo efetivo total (CET), não só a parcela\n✅ Ajuste o presente ao dinheiro que você já tem\n\n💬 Você já pagou um Natal até o ano seguinte?\n\nSegue o @grana8bit 🎮\n\n#emprestimo #dividas #juros #educacaofinanceira #pixelart",
+  "caption_tiktok": "Pegar empréstimo pra fechar as contas do Natal? Faça esta conta antes 🧮\n\nSimulação: R$ 1.000 em 12 parcelas, com juros de 5% ao mês, viram 12 parcelas de cerca de R$ 113, ou seja, perto de R$ 1.350 no total (valores simulados, sem IOF e tarifas).\nE a última parcela chega lá pelo Natal seguinte.\n\n✅ Olhe o custo efetivo total (CET), não só a parcela\n✅ Ajuste o presente ao dinheiro que você já tem\n\n💬 Você já pagou um Natal até o ano seguinte?\n\nSegue o @grana8bit3 🎮\n\n#emprestimo #dividas #juros #educacaofinanceira #pixelart",
+  "tags": [
+   "empréstimo",
+   "dívidas",
+   "juros",
+   "natal",
+   "educação financeira"
+  ],
+  "quando": "2026-12-22T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "A CONTA",
+     "sub": "DO NATAL",
+     "bg": "red",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Empréstimo pra pagar o *Natal*? Faz essa [conta.]"
+   },
+   {
+    "id": "s2",
+    "type": "count",
+    "p": {
+     "from": 0,
+     "to": 1000,
+     "prefix": "R$ ",
+     "label": "EMPRÉSTIMO",
+     "bg": "night",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Pegue mil reais com *cinco por cento* de juros ao [mês.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "calendar",
+     "s": 3,
+     "pill": "12 PARCELAS",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "blue"
+    },
+    "cap": "Em doze parcelas, cada uma fica perto de cento e [treze.]"
+   },
+   {
+    "id": "s4",
+    "type": "count",
+    "p": {
+     "from": 1000,
+     "to": 1350,
+     "prefix": "R$ ",
+     "label": "TOTAL PAGO",
+     "bg": "purple",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "No total, você devolve cerca de mil trezentos e [cinquenta.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "tree",
+     "s": 3,
+     "pill": "ATÉ O OUTRO NATAL",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "gray"
+    },
+    "cap": "E a última parcela chega lá pelo *Natal* do ano [seguinte.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "n",
+     "pose": "point",
+     "bg": "green",
+     "props": [
+      "wallet"
+     ]
+    },
+    "cap": "Olhe o *custo total*, não só a parcela, e ajuste o [presente.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* e faz a conta antes de [assinar.]"
+   }
+  ]
+ },
+ {
+  "slug": "07_frutas_na_entrada",
+  "title": "Por que as frutas ficam na entrada do mercado? #Shorts",
+  "caption": "Já reparou que o hortifrúti costuma ser a primeira coisa do mercado? 🍎\n\nUma explicação comum no varejo: cores fortes e cheiro de fresco deixam a primeira impressão da loja boa e passam a sensação de que você está fazendo escolhas saudáveis. Com essa sensação, fica mais fácil relaxar no resto do carrinho.\n\n✅ Siga a lista do começo ao fim\n✅ Deixe para olhar as ofertas só depois do que precisa\n\n💬 No seu mercado, o que fica logo na entrada?\n\nSegue o @grana8bit 🎮\n\n#truquesdomercado #supermercado #compraporimpulso #educacaofinanceira #pixelart",
+  "caption_tiktok": "Já reparou que o hortifrúti costuma ser a primeira coisa do mercado? 🍎\n\nUma explicação comum no varejo: cores fortes e cheiro de fresco deixam a primeira impressão da loja boa e passam a sensação de que você está fazendo escolhas saudáveis. Com essa sensação, fica mais fácil relaxar no resto do carrinho.\n\n✅ Siga a lista do começo ao fim\n✅ Deixe para olhar as ofertas só depois do que precisa\n\n💬 No seu mercado, o que fica logo na entrada?\n\nSegue o @grana8bit3 🎮\n\n#truquesdomercado #supermercado #compraporimpulso #educacaofinanceira #pixelart",
+  "tags": [
+   "truques do mercado",
+   "supermercado",
+   "compra por impulso",
+   "psicologia do consumo",
+   "educação financeira"
+  ],
+  "quando": "2026-12-23T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "NA ENTRADA?",
+     "sub": "FRUTAS E VERDURAS",
+     "bg": "green",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Por que as *frutas* ficam na entrada do [mercado?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "food",
+     "s": 3,
+     "pill": "CORES",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "orange"
+    },
+    "cap": "Uma explicação *comum*: cores fortes chamam a [atenção.]"
+   },
+   {
+    "id": "s3",
+    "type": "brain",
+    "p": {
+     "pill": "BOA IMPRESSÃO",
+     "bg": "purple"
+    },
+    "cap": "E passam a sensação de que você está fazendo escolhas [saudáveis.]"
+   },
+   {
+    "id": "s4",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "happy",
+     "pose": "normal",
+     "bg": "pink",
+     "props": [
+      "cart",
+      "candy"
+     ]
+    },
+    "cap": "Com isso, fica mais fácil *relaxar* no resto do [carrinho.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "candy",
+     "s": 3,
+     "pill": "PRÊMIO",
+     "pc": [
+      255,
+      230,
+      80
+     ],
+     "bg": "night"
+    },
+    "cap": "O doce no fim da loja parece um prêmio [merecido.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "SIGA A LISTA"
+      ],
+      [
+       "x",
+       "SEM PRÊMIO"
+      ]
+     ],
+     "bg": "sky"
+    },
+    "cap": "Siga a *lista* do começo ao fim, sem [desvio.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit*: todo dia um truque novo do [mercado.]"
+   }
+  ]
+ },
+ {
+  "slug": "08_dinheiro_achado",
+  "title": "Dinheiro extra some mais rápido? #Shorts",
+  "caption": "Restituição, 13º, um Pix inesperado… por que esse dinheiro some tão rápido? 💸\n\nO economista Richard Thaler (Nobel de Economia 2017) chamou isso de contabilidade mental: a gente separa o dinheiro em \"caixinhas\" na cabeça. O dinheiro do salário é sério; o \"extra\" parece de brincadeira.\nMas R$ 100 são R$ 100, venha de onde vier.\n\n✅ Antes de gastar o extra, dê um destino a ele (conta, reserva, meta)\n\n💬 O que você fez com o seu último dinheiro extra?\n\nSegue o @grana8bit 🎮\n\n#contabilidademental #dinheiroextra #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "caption_tiktok": "Restituição, 13º, um Pix inesperado… por que esse dinheiro some tão rápido? 💸\n\nO economista Richard Thaler (Nobel de Economia 2017) chamou isso de contabilidade mental: a gente separa o dinheiro em \"caixinhas\" na cabeça. O dinheiro do salário é sério; o \"extra\" parece de brincadeira.\nMas R$ 100 são R$ 100, venha de onde vier.\n\n✅ Antes de gastar o extra, dê um destino a ele (conta, reserva, meta)\n\n💬 O que você fez com o seu último dinheiro extra?\n\nSegue o @grana8bit3 🎮\n\n#contabilidademental #dinheiroextra #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "tags": [
+   "contabilidade mental",
+   "13º salário",
+   "psicologia do consumo",
+   "richard thaler",
+   "educação financeira"
+  ],
+  "quando": "2026-12-23T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "bill",
+     "s": 3,
+     "pill": "DINHEIRO EXTRA",
+     "pc": [
+      60,
+      190,
+      110
+     ],
+     "bg": "gold"
+    },
+    "cap": "Por que dinheiro *extra* some tão [rápido?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "CAIXINHAS",
+     "bg": "purple"
+    },
+    "cap": "O nome é *contabilidade mental*, de Richard [Thaler.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "crown",
+     "s": 3,
+     "pill": "NOBEL",
+     "pc": [
+      255,
+      230,
+      80
+     ],
+     "bg": "purple"
+    },
+    "cap": "Ele ganhou o Nobel de Economia, em dois mil e [dezessete.]"
+   },
+   {
+    "id": "s4",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "bank",
+      "label": "SALÁRIO"
+     },
+     "right": {
+      "icon": "gift",
+      "label": "EXTRA"
+     },
+     "win": "left",
+     "bg": "teal"
+    },
+    "cap": "O salário parece *sério*. O dinheiro extra parece de [brincadeira.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "coin",
+     "s": 4,
+     "pill": "MESMO VALOR",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "night"
+    },
+    "cap": "Mas cem reais são cem reais, venha de onde [vier.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "n",
+     "pose": "point",
+     "bg": "green",
+     "props": [
+      "piggy"
+     ]
+    },
+    "cap": "Antes de gastar, dê um *destino* pro [extra.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *extra* e conta o que você fez com o [seu.]"
+   }
+  ]
+ },
+ {
+  "slug": "09_cartao_de_loja",
+  "title": "Nunca aceite o cartão da loja sem saber disso #Shorts",
+  "caption": "\"Faz o cartão da loja e ganha desconto na primeira compra!\" 💳\n\nO desconto é real, mas o cartão fica. Cartões de loja costumam ter juros altos no rotativo, e o limite extra é um convite a parcelar mais.\nDesde 2024 (Lei 14.690/2023), os juros e encargos do rotativo e do parcelamento da fatura não podem passar do valor original da dívida. Mesmo assim, a dívida pode dobrar.\n\n✅ Pergunte o CET e a anuidade\n✅ Se aceitar, pague a fatura inteira\n\n💬 Quantos cartões de loja você tem na carteira?\n\nSegue o @grana8bit 🎮\n\n#cartaodeloja #rotativo #juros #educacaofinanceira #pixelart",
+  "caption_tiktok": "\"Faz o cartão da loja e ganha desconto na primeira compra!\" 💳\n\nO desconto é real, mas o cartão fica. Cartões de loja costumam ter juros altos no rotativo, e o limite extra é um convite a parcelar mais.\nDesde 2024 (Lei 14.690/2023), os juros e encargos do rotativo e do parcelamento da fatura não podem passar do valor original da dívida. Mesmo assim, a dívida pode dobrar.\n\n✅ Pergunte o CET e a anuidade\n✅ Se aceitar, pague a fatura inteira\n\n💬 Quantos cartões de loja você tem na carteira?\n\nSegue o @grana8bit3 🎮\n\n#cartaodeloja #rotativo #juros #educacaofinanceira #pixelart",
+  "tags": [
+   "cartão de loja",
+   "rotativo",
+   "juros",
+   "dívidas",
+   "educação financeira"
+  ],
+  "quando": "2026-12-23T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "no",
+    "p": {
+     "icon": "card",
+     "pill": "CARTÃO DA LOJA",
+     "bg": "red"
+    },
+    "cap": "*Nunca* aceite o cartão da loja sem saber [disso.]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "n",
+     "pose": "shrug",
+     "bg": "blue",
+     "props": [
+      "tag"
+     ]
+    },
+    "cap": "O desconto da primeira compra é *real*, mas o cartão [fica.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "bag",
+     "s": 3,
+     "pill": "LIMITE EXTRA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "pink"
+    },
+    "cap": "E o limite extra vira convite pra *parcelar* [mais.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "fire",
+     "s": 3,
+     "pill": "JUROS ALTOS",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "night"
+    },
+    "cap": "Se atrasar, os juros do *rotativo* costumam ser [altos.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "lock",
+     "s": 3,
+     "pill": "TETO",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "purple"
+    },
+    "cap": "Desde dois mil e vinte e quatro, os juros têm um teto [legal.]"
+   },
+   {
+    "id": "s6",
+    "type": "bars",
+    "p": {
+     "items": [
+      [
+       "DÍVIDA",
+       100,
+       [
+        70,
+        140,
+        240
+       ]
+      ],
+      [
+       "ATÉ",
+       200,
+       [
+        255,
+        90,
+        90
+       ],
+       "2X"
+      ]
+     ],
+     "bg": "gray"
+    },
+    "cap": "Mas mesmo com o teto, a dívida ainda pode [dobrar.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* antes de assinar qualquer [cartão.]"
+   }
+  ]
+ },
+ {
+  "slug": "10_brinquedo_na_altura",
+  "title": "Por que os brinquedos ficam na altura das crianças? #Shorts",
+  "caption": "Véspera de Natal com criança na loja? Repare nas prateleiras 🧸\n\nÉ comum o varejo colocar brinquedos e doces na altura dos olhos de quem vai pedir, não de quem vai pagar. A criança vê, pega e pede. E dizer \"não\" na frente de todo mundo é mais difícil.\n\n✅ Combine o presente antes de entrar\n✅ Evite os corredores de brinquedo quando não for comprar\n\n💬 Seu filho, sobrinho ou afilhado já fez isso com você?\n\nSegue o @grana8bit 🎮\n\n#natal #brinquedos #truquesdomercado #educacaofinanceira #pixelart",
+  "caption_tiktok": "Véspera de Natal com criança na loja? Repare nas prateleiras 🧸\n\nÉ comum o varejo colocar brinquedos e doces na altura dos olhos de quem vai pedir, não de quem vai pagar. A criança vê, pega e pede. E dizer \"não\" na frente de todo mundo é mais difícil.\n\n✅ Combine o presente antes de entrar\n✅ Evite os corredores de brinquedo quando não for comprar\n\n💬 Seu filho, sobrinho ou afilhado já fez isso com você?\n\nSegue o @grana8bit3 🎮\n\n#natal #brinquedos #truquesdomercado #educacaofinanceira #pixelart",
+  "tags": [
+   "brinquedos",
+   "natal",
+   "truques de loja",
+   "compra por impulso",
+   "educação financeira"
+  ],
+  "quando": "2026-12-24T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "happy",
+     "pose": "up",
+     "bg": "sky",
+     "props": [
+      "gift"
+     ]
+    },
+    "cap": "Por que os brinquedos ficam na *altura* das [crianças?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "target",
+     "s": 3,
+     "pill": "ALTURA CERTA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "orange"
+    },
+    "cap": "É comum a loja colocar o produto na altura de quem vai [pedir.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "wallet",
+     "s": 3,
+     "pill": "QUEM PAGA",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "gray"
+    },
+    "cap": "E não na altura de quem vai *pagar* a [conta.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "VÊ E PEDE",
+     "bg": "purple"
+    },
+    "cap": "A criança vê, pega e [pede.]"
+   },
+   {
+    "id": "s5",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "sad",
+     "pose": "shrug",
+     "bg": "night"
+    },
+    "cap": "E dizer *não* na frente de todo mundo fica bem mais [difícil.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "check",
+       "COMBINE ANTES"
+      ],
+      [
+       "x",
+       "DESVIE O CORREDOR"
+      ]
+     ],
+     "bg": "green"
+    },
+    "cap": "Combine o presente *antes* de entrar na [loja.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit*: todo dia um truque novo do [varejo.]"
+   }
+  ]
+ },
+ {
+  "slug": "11_fila_atrai_fila",
+  "title": "Por que fila atrai mais fila? #Shorts",
+  "caption": "Loja vazia ao lado, mas você entra justo na que tem fila? 👥\n\nO psicólogo Robert Cialdini chamou isso de prova social: quando não temos certeza, copiamos o que os outros fazem. Fila, \"mais vendido\" e \"X pessoas vendo agora\" usam o mesmo atalho.\nNem sempre a escolha da maioria é a melhor pra você.\n\n✅ Pergunte: eu queria isso antes de ver a fila?\n\n💬 Qual foi a última fila em que você entrou sem saber pra quê?\n\nSegue o @grana8bit 🎮\n\n#provasocial #efeitomanada #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "caption_tiktok": "Loja vazia ao lado, mas você entra justo na que tem fila? 👥\n\nO psicólogo Robert Cialdini chamou isso de prova social: quando não temos certeza, copiamos o que os outros fazem. Fila, \"mais vendido\" e \"X pessoas vendo agora\" usam o mesmo atalho.\nNem sempre a escolha da maioria é a melhor pra você.\n\n✅ Pergunte: eu queria isso antes de ver a fila?\n\n💬 Qual foi a última fila em que você entrou sem saber pra quê?\n\nSegue o @grana8bit3 🎮\n\n#provasocial #efeitomanada #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "tags": [
+   "prova social",
+   "efeito manada",
+   "psicologia do consumo",
+   "compra por impulso",
+   "educação financeira"
+  ],
+  "quando": "2026-12-24T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "people",
+     "s": 4,
+     "pill": "FILA",
+     "pc": [
+      130,
+      70,
+      230
+     ],
+     "bg": "pink"
+    },
+    "cap": "Por que *fila* atrai mais [fila?]"
+   },
+   {
+    "id": "s2",
+    "type": "brain",
+    "p": {
+     "pill": "COPIAR",
+     "bg": "purple"
+    },
+    "cap": "Porque, na dúvida, a gente *copia* o que os outros [fazem.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "bulb",
+     "s": 3,
+     "pill": "PROVA SOCIAL",
+     "pc": [
+      255,
+      230,
+      80
+     ],
+     "bg": "night"
+    },
+    "cap": "O psicólogo Robert Cialdini chamou isso de *prova* [social.]"
+   },
+   {
+    "id": "s4",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "crown",
+       "MAIS VENDIDO"
+      ],
+      [
+       "people",
+       "VENDO AGORA"
+      ],
+      [
+       "fire",
+       "ÚLTIMAS VAGAS"
+      ]
+     ],
+     "bg": "purple"
+    },
+    "cap": "Mais vendido, pessoas vendo agora: o mesmo [atalho.]"
+   },
+   {
+    "id": "s5",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "people",
+      "label": "MAIORIA"
+     },
+     "right": {
+      "icon": "target",
+      "label": "VOCÊ"
+     },
+     "win": "right",
+     "bg": "teal"
+    },
+    "cap": "Mas a escolha da maioria nem sempre é a *melhor* pra [você.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "n",
+     "pose": "think",
+     "bg": "green"
+    },
+    "cap": "Pergunte: eu *queria* isso antes de ver a [fila?]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* e sai da fila da [manada.]"
+   }
+  ]
+ },
+ {
+  "slug": "12_cafezinho_por_ano",
+  "title": "Quanto custa um cafezinho por dia em um ano? #Shorts",
+  "caption": "R$ 6 parece nada. Mas e em um ano? ☕\n\nSimulação: um café de R$ 6 por dia, todos os dias, dá R$ 2.190 em 365 dias (valores simulados).\nNão é pra cortar o café! É pra ver quanto custam os pequenos gastos repetidos e escolher conscientemente quais valem a pena pra você.\n\n✅ Some seus 3 gastos diários mais comuns e multiplique por 365\n\n💬 Qual pequeno gasto seu daria o maior susto em um ano?\n\nSegue o @grana8bit 🎮\n\n#gastospequenos #orcamento #cafe #educacaofinanceira #pixelart",
+  "caption_tiktok": "R$ 6 parece nada. Mas e em um ano? ☕\n\nSimulação: um café de R$ 6 por dia, todos os dias, dá R$ 2.190 em 365 dias (valores simulados).\nNão é pra cortar o café! É pra ver quanto custam os pequenos gastos repetidos e escolher conscientemente quais valem a pena pra você.\n\n✅ Some seus 3 gastos diários mais comuns e multiplique por 365\n\n💬 Qual pequeno gasto seu daria o maior susto em um ano?\n\nSegue o @grana8bit3 🎮\n\n#gastospequenos #orcamento #cafe #educacaofinanceira #pixelart",
+  "tags": [
+   "gastos pequenos",
+   "cafezinho",
+   "orçamento",
+   "simulação",
+   "educação financeira"
+  ],
+  "quando": "2026-12-24T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "1 CAFÉ",
+     "sub": "POR DIA",
+     "bg": "orange",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Quanto custa um *cafezinho* por dia em um [ano?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "coffee",
+     "s": 4,
+     "pill": "R$ 6",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "sky"
+    },
+    "cap": "Um café de seis reais parece [nada.]"
+   },
+   {
+    "id": "s3",
+    "type": "count",
+    "p": {
+     "from": 6,
+     "to": 2190,
+     "prefix": "R$ ",
+     "label": "EM 365 DIAS",
+     "bg": "night",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "Mas todo dia, em um ano, vira dois mil cento e noventa [reais.]"
+   },
+   {
+    "id": "s4",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "happy",
+     "pose": "wave",
+     "bg": "pink",
+     "props": [
+      "coffee"
+     ]
+    },
+    "cap": "Calma, não é pra cortar o [café!]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "calendar",
+     "s": 3,
+     "pill": "REPETIDOS",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "purple"
+    },
+    "cap": "É pra ver quanto custam os pequenos gastos [repetidos.]"
+   },
+   {
+    "id": "s6",
+    "type": "icon",
+    "p": {
+     "icon": "bulb",
+     "s": 3,
+     "pill": "FAÇA A CONTA",
+     "pc": [
+      60,
+      190,
+      110
+     ],
+     "bg": "green"
+    },
+    "cap": "Some três gastos do seu dia e multiplique por trezentos e sessenta e [cinco.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta o *gasto* que mais te assustou nessa [conta.]"
+   }
+  ]
+ },
+ {
+  "slug": "13_efeito_ikea",
+  "title": "Por que a gente valoriza o que montou sozinho? #Shorts",
+  "caption": "Montou o móvel sozinho e agora acha ele lindo? 🛠️\n\nIsso tem nome: efeito IKEA. Num estudo de Norton, Mochon e Ariely (2012), quem montou uma caixa sozinho aceitava pagar mais por ela do que por uma igual já montada.\nO esforço faz a gente gostar mais. Por isso tantos produtos pedem que você \"personalize\" ou \"monte o seu\".\n\n✅ Na hora de comparar preço, separe o esforço do valor real\n\n💬 Qual coisa que você montou ou fez vale mais pra você do que deveria?\n\nSegue o @grana8bit 🎮\n\n#efeitoikea #psicologiadoconsumo #curiosidades #educacaofinanceira #pixelart",
+  "caption_tiktok": "Montou o móvel sozinho e agora acha ele lindo? 🛠️\n\nIsso tem nome: efeito IKEA. Num estudo de Norton, Mochon e Ariely (2012), quem montou uma caixa sozinho aceitava pagar mais por ela do que por uma igual já montada.\nO esforço faz a gente gostar mais. Por isso tantos produtos pedem que você \"personalize\" ou \"monte o seu\".\n\n✅ Na hora de comparar preço, separe o esforço do valor real\n\n💬 Qual coisa que você montou ou fez vale mais pra você do que deveria?\n\nSegue o @grana8bit3 🎮\n\n#efeitoikea #psicologiadoconsumo #curiosidades #educacaofinanceira #pixelart",
+  "tags": [
+   "efeito ikea",
+   "psicologia do consumo",
+   "economia comportamental",
+   "dan ariely",
+   "educação financeira"
+  ],
+  "quando": "2026-12-25T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "happy",
+     "pose": "up",
+     "bg": "gold",
+     "props": [
+      "house"
+     ]
+    },
+    "cap": "Por que a gente valoriza o que *montou* [sozinho?]"
+   },
+   {
+    "id": "s2",
+    "type": "big",
+    "p": {
+     "text": "EFEITO",
+     "sub": "IKEA",
+     "bg": "blue",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Isso tem nome: efeito [IKEA.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "gift",
+     "s": 3,
+     "pill": "MONTE VOCÊ",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "teal"
+    },
+    "cap": "Num estudo de dois mil e doze, pessoas montaram caixas [simples.]"
+   },
+   {
+    "id": "s4",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "gift",
+      "label": "PRONTA"
+     },
+     "right": {
+      "icon": "heart",
+      "label": "MONTEI"
+     },
+     "win": "right",
+     "bg": "pink"
+    },
+    "cap": "E aceitavam pagar *mais* pela caixa que elas mesmas [montaram.]"
+   },
+   {
+    "id": "s5",
+    "type": "brain",
+    "p": {
+     "pill": "ESFORÇO",
+     "bg": "purple"
+    },
+    "cap": "O *esforço* faz a gente gostar mais do [produto.]"
+   },
+   {
+    "id": "s6",
+    "type": "icon",
+    "p": {
+     "icon": "tag",
+     "s": 3,
+     "pill": "PERSONALIZE",
+     "pc": [
+      255,
+      230,
+      80
+     ],
+     "bg": "night"
+    },
+    "cap": "Por isso tanta loja pede pra você *personalizar* o [seu.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit*: todo dia uma curiosidade do seu [bolso.]"
+   }
+  ]
+ },
+ {
+  "slug": "14_taxa_no_final",
+  "title": "A taxa que só aparece no final da compra #Shorts",
+  "caption": "O ingresso era R$ 100… e no fim virou R$ 130? 🎟️\n\nIsso se chama \"drip pricing\": as taxas pingam aos poucos e só aparecem no último passo. Um estudo com uma grande plataforma de ingressos dos EUA (Blake e colegas, 2021) viu que, quando as taxas só apareciam no final, as pessoas gastavam mais.\nDepois de escolher, desistir parece perder tempo.\n\n✅ Vá até a tela final antes de decidir\n✅ Compare sempre o preço total\n\n💬 Qual taxa surpresa já te pegou no final?\n\nSegue o @grana8bit 🎮\n\n#taxaescondida #comprasonline #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "caption_tiktok": "O ingresso era R$ 100… e no fim virou R$ 130? 🎟️\n\nIsso se chama \"drip pricing\": as taxas pingam aos poucos e só aparecem no último passo. Um estudo com uma grande plataforma de ingressos dos EUA (Blake e colegas, 2021) viu que, quando as taxas só apareciam no final, as pessoas gastavam mais.\nDepois de escolher, desistir parece perder tempo.\n\n✅ Vá até a tela final antes de decidir\n✅ Compare sempre o preço total\n\n💬 Qual taxa surpresa já te pegou no final?\n\nSegue o @grana8bit3 🎮\n\n#taxaescondida #comprasonline #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "tags": [
+   "taxas escondidas",
+   "drip pricing",
+   "compras online",
+   "psicologia do consumo",
+   "educação financeira"
+  ],
+  "quando": "2026-12-25T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "count",
+    "p": {
+     "from": 100,
+     "to": 130,
+     "prefix": "R$ ",
+     "label": "NO FINAL",
+     "bg": "night",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "O ingresso era cem reais, e no fim virou cento e [trinta.]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "warning",
+     "s": 3,
+     "pill": "TAXA SURPRESA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "orange"
+    },
+    "cap": "São as taxas que só aparecem no *último* [passo.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "phone",
+     "s": 3,
+     "pill": "ESTUDO",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "blue"
+    },
+    "cap": "Um estudo com uma plataforma de ingressos testou [isso.]"
+   },
+   {
+    "id": "s4",
+    "type": "bars",
+    "p": {
+     "items": [
+      [
+       "TAXA ANTES",
+       100,
+       [
+        70,
+        140,
+        240
+       ]
+      ],
+      [
+       "TAXA NO FIM",
+       120,
+       [
+        255,
+        90,
+        90
+       ],
+       "MAIS"
+      ]
+     ],
+     "bg": "purple"
+    },
+    "cap": "Com as taxas *no final*, as pessoas gastaram [mais.]"
+   },
+   {
+    "id": "s5",
+    "type": "brain",
+    "p": {
+     "pill": "JÁ ESCOLHI",
+     "bg": "purple"
+    },
+    "cap": "Depois de escolher, desistir parece *perder* [tempo.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "n",
+     "pose": "point",
+     "bg": "green",
+     "props": [
+      "phone"
+     ]
+    },
+    "cap": "Vá até a tela *final* e compare sempre o preço [total.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* pra ver o preço de [verdade.]"
+   }
+  ]
+ },
+ {
+  "slug": "15_metodo_envelopes",
+  "title": "Método dos envelopes em 30 segundos #Shorts",
+  "caption": "O método mais antigo de organizar dinheiro ainda funciona ✉️\n\n1. Separe o dinheiro do mês em envelopes: mercado, transporte, lazer…\n2. Gastou o envelope? Acabou aquela categoria no mês.\n3. Sobrou? Vai pra reserva.\nNo digital: use as \"caixinhas\" ou contas separadas do seu banco.\n\n✅ Comece com só 3 envelopes\n\n💬 Você usa algum jeito de separar o dinheiro por categoria?\n\nSegue o @grana8bit 🎮\n\n#metododosenvelopes #orcamento #organizacaofinanceira #educacaofinanceira #pixelart",
+  "caption_tiktok": "O método mais antigo de organizar dinheiro ainda funciona ✉️\n\n1. Separe o dinheiro do mês em envelopes: mercado, transporte, lazer…\n2. Gastou o envelope? Acabou aquela categoria no mês.\n3. Sobrou? Vai pra reserva.\nNo digital: use as \"caixinhas\" ou contas separadas do seu banco.\n\n✅ Comece com só 3 envelopes\n\n💬 Você usa algum jeito de separar o dinheiro por categoria?\n\nSegue o @grana8bit3 🎮\n\n#metododosenvelopes #orcamento #organizacaofinanceira #educacaofinanceira #pixelart",
+  "tags": [
+   "método dos envelopes",
+   "orçamento",
+   "organização financeira",
+   "hábitos financeiros",
+   "educação financeira"
+  ],
+  "quando": "2026-12-25T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "ENVELOPES",
+     "sub": "EM 30 SEGUNDOS",
+     "bg": "teal",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "O método dos *envelopes* em trinta [segundos.]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "bill",
+     "s": 3,
+     "pill": "PASSO 1",
+     "pc": [
+      60,
+      190,
+      110
+     ],
+     "bg": "green",
+     "n": 3
+    },
+    "cap": "*Passo um*: separe o dinheiro do mês em [envelopes.]"
+   },
+   {
+    "id": "s3",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "food",
+       "MERCADO"
+      ],
+      [
+       "car",
+       "TRANSPORTE"
+      ],
+      [
+       "heart",
+       "LAZER"
+      ]
+     ],
+     "bg": "sky"
+    },
+    "cap": "Um pra mercado, um pra transporte, um pra [lazer.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "x",
+     "s": 3,
+     "pill": "PASSO 2",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "red"
+    },
+    "cap": "*Passo dois*: acabou o envelope, acabou a [categoria.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "piggy",
+     "s": 3,
+     "pill": "PASSO 3",
+     "pc": [
+      255,
+      230,
+      80
+     ],
+     "bg": "purple"
+    },
+    "cap": "*Passo três*: o que sobrar vai pra [reserva.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "n",
+     "pose": "point",
+     "bg": "blue",
+     "props": [
+      "phone"
+     ]
+    },
+    "cap": "No celular, use as *caixinhas* do seu [banco.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* e testa com só três [envelopes.]"
+   }
+  ]
+ },
+ {
+  "slug": "16_troca_de_presente",
+  "title": "A loja é obrigada a trocar seu presente? #Shorts",
+  "caption": "Ganhou presente que não serviu? Veja o que diz a lei 🎁\n\nPelo Código de Defesa do Consumidor:\n• Loja física, produto sem defeito: a troca não é obrigatória. Mas se a loja prometeu troca (etiqueta, cartaz, nota), ela tem que cumprir.\n• Com defeito: 30 dias pra reclamar (não duráveis) ou 90 dias (duráveis).\n• Compra pela internet ou telefone: 7 dias de arrependimento, a partir do recebimento (art. 49).\n\n✅ Guarde a nota e a etiqueta de troca\n\n💬 Qual presente você vai tentar trocar?\n\nSegue o @grana8bit 🎮\n\n#trocadepresente #direitodoconsumidor #cdc #educacaofinanceira #pixelart",
+  "caption_tiktok": "Ganhou presente que não serviu? Veja o que diz a lei 🎁\n\nPelo Código de Defesa do Consumidor:\n• Loja física, produto sem defeito: a troca não é obrigatória. Mas se a loja prometeu troca (etiqueta, cartaz, nota), ela tem que cumprir.\n• Com defeito: 30 dias pra reclamar (não duráveis) ou 90 dias (duráveis).\n• Compra pela internet ou telefone: 7 dias de arrependimento, a partir do recebimento (art. 49).\n\n✅ Guarde a nota e a etiqueta de troca\n\n💬 Qual presente você vai tentar trocar?\n\nSegue o @grana8bit3 🎮\n\n#trocadepresente #direitodoconsumidor #cdc #educacaofinanceira #pixelart",
+  "tags": [
+   "troca de presente",
+   "código de defesa do consumidor",
+   "direitos do consumidor",
+   "natal",
+   "educação financeira"
+  ],
+  "quando": "2026-12-26T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "sad",
+     "pose": "shrug",
+     "bg": "red",
+     "props": [
+      "gift"
+     ]
+    },
+    "cap": "A loja é obrigada a *trocar* seu [presente?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "x",
+     "s": 3,
+     "pill": "SEM DEFEITO",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "night"
+    },
+    "cap": "Na loja física, sem defeito, a troca *não* é [obrigatória.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "check",
+     "s": 3,
+     "pill": "PROMETEU, CUMPRE",
+     "pc": [
+      60,
+      190,
+      110
+     ],
+     "bg": "green"
+    },
+    "cap": "Mas se a loja *prometeu* troca, ela tem que [cumprir.]"
+   },
+   {
+    "id": "s4",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "calendar",
+       "30 DIAS"
+      ],
+      [
+       "calendar",
+       "90 DURÁVEIS"
+      ]
+     ],
+     "bg": "blue"
+    },
+    "cap": "Com defeito: trinta ou noventa dias pra [reclamar.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "phone",
+     "s": 3,
+     "pill": "7 DIAS ONLINE",
+     "pc": [
+      255,
+      230,
+      80
+     ],
+     "bg": "purple"
+    },
+    "cap": "Comprou pela internet? São *sete* dias de [arrependimento.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "n",
+     "pose": "point",
+     "bg": "teal",
+     "props": [
+      "tag"
+     ]
+    },
+    "cap": "Guarde a *nota* e a etiqueta de [troca.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Salva esse vídeo e manda pra quem vai *trocar* [presente.]"
+   }
+  ]
+ },
+ {
+  "slug": "17_tarifa_do_banco",
+  "title": "A tarifa do banco que você esquece que paga #Shorts",
+  "caption": "Já olhou quanto o seu banco cobra todo mês? 🏦\n\nSimulação: uma cesta de R$ 30 por mês dá R$ 360 por ano (valores simulados). Muita gente paga sem usar metade dos serviços.\nPelas regras do Banco Central, toda conta tem direito a um pacote de serviços essenciais sem tarifa, e o banco não pode te obrigar a contratar uma cesta.\n\n✅ Veja no extrato quanto paga de tarifa\n✅ Compare com o que você realmente usa\n✅ Se não usa, peça a troca para os serviços essenciais\n\n💬 Quanto você paga de tarifa por mês?\n\nSegue o @grana8bit 🎮\n\n#tarifabancaria #banco #orcamento #educacaofinanceira #pixelart",
+  "caption_tiktok": "Já olhou quanto o seu banco cobra todo mês? 🏦\n\nSimulação: uma cesta de R$ 30 por mês dá R$ 360 por ano (valores simulados). Muita gente paga sem usar metade dos serviços.\nPelas regras do Banco Central, toda conta tem direito a um pacote de serviços essenciais sem tarifa, e o banco não pode te obrigar a contratar uma cesta.\n\n✅ Veja no extrato quanto paga de tarifa\n✅ Compare com o que você realmente usa\n✅ Se não usa, peça a troca para os serviços essenciais\n\n💬 Quanto você paga de tarifa por mês?\n\nSegue o @grana8bit3 🎮\n\n#tarifabancaria #banco #orcamento #educacaofinanceira #pixelart",
+  "tags": [
+   "tarifa bancária",
+   "banco",
+   "serviços essenciais",
+   "orçamento",
+   "educação financeira"
+  ],
+  "quando": "2026-12-26T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "bank",
+     "s": 4,
+     "pill": "TARIFA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "gray"
+    },
+    "cap": "A *tarifa* do banco que você esquece que [paga.]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "n",
+     "pose": "think",
+     "bg": "blue",
+     "props": [
+      "phone"
+     ]
+    },
+    "cap": "Já olhou quanto o banco cobra todo [mês?]"
+   },
+   {
+    "id": "s3",
+    "type": "count",
+    "p": {
+     "from": 30,
+     "to": 360,
+     "prefix": "R$ ",
+     "label": "SIMULAÇÃO",
+     "bg": "night",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "Trinta reais por mês viram trezentos e sessenta por [ano.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "x",
+     "s": 3,
+     "pill": "SEM USAR",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "orange"
+    },
+    "cap": "E muita gente paga sem usar *metade* dos [serviços.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "check",
+     "s": 3,
+     "pill": "ESSENCIAIS",
+     "pc": [
+      60,
+      190,
+      110
+     ],
+     "bg": "green"
+    },
+    "cap": "Toda conta tem direito a serviços *essenciais* sem [tarifa.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "phone",
+       "VEJA O EXTRATO"
+      ],
+      [
+       "check",
+       "COMPARE O USO"
+      ],
+      [
+       "bank",
+       "PEÇA A TROCA"
+      ]
+     ],
+     "bg": "teal"
+    },
+    "cap": "Veja o extrato, compare e peça a [troca.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* e corta o gasto que você nem [vê.]"
+   }
+  ]
+ },
+ {
+  "slug": "18_cashback",
+  "title": "Cashback: você ganha ou gasta mais? #Shorts",
+  "caption": "\"Ganhe 10% de volta!\" Parece dinheiro grátis, né? 💰\n\nCashback é um desconto que chega depois. Ele é bom quando a compra já ia acontecer. O problema é quando você compra pra \"ganhar\" o cashback: gastar R$ 100 pra receber R$ 10 de volta ainda é gastar R$ 90 (simulação).\nE muitas vezes ele vem como crédito que só vale naquela loja.\n\n✅ Primeiro decida se precisa; o cashback é bônus\n✅ Veja prazo e onde o crédito pode ser usado\n\n💬 Você já comprou algo só por causa do cashback?\n\nSegue o @grana8bit 🎮\n\n#cashback #promocao #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "caption_tiktok": "\"Ganhe 10% de volta!\" Parece dinheiro grátis, né? 💰\n\nCashback é um desconto que chega depois. Ele é bom quando a compra já ia acontecer. O problema é quando você compra pra \"ganhar\" o cashback: gastar R$ 100 pra receber R$ 10 de volta ainda é gastar R$ 90 (simulação).\nE muitas vezes ele vem como crédito que só vale naquela loja.\n\n✅ Primeiro decida se precisa; o cashback é bônus\n✅ Veja prazo e onde o crédito pode ser usado\n\n💬 Você já comprou algo só por causa do cashback?\n\nSegue o @grana8bit3 🎮\n\n#cashback #promocao #psicologiadoconsumo #educacaofinanceira #pixelart",
+  "tags": [
+   "cashback",
+   "promoção",
+   "psicologia do consumo",
+   "compras online",
+   "educação financeira"
+  ],
+  "quando": "2026-12-26T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "coin",
+     "s": 4,
+     "pill": "CASHBACK",
+     "pc": [
+      60,
+      190,
+      110
+     ],
+     "bg": "gold"
+    },
+    "cap": "Cashback: você *ganha* ou gasta [mais?]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "happy",
+     "pose": "up",
+     "bg": "pink",
+     "props": [
+      "phone"
+     ]
+    },
+    "cap": "Parece dinheiro grátis, [né?]"
+   },
+   {
+    "id": "s3",
+    "type": "count",
+    "p": {
+     "from": 100,
+     "to": 90,
+     "prefix": "R$ ",
+     "label": "VOCÊ GASTOU",
+     "bg": "night",
+     "color": [
+      255,
+      90,
+      90
+     ]
+    },
+    "cap": "Mas gastar cem pra receber dez de volta ainda é gastar [noventa.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "lock",
+     "s": 3,
+     "pill": "SÓ NESSA LOJA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "purple"
+    },
+    "cap": "E muitas vezes o crédito só vale naquela [loja.]"
+   },
+   {
+    "id": "s5",
+    "type": "brain",
+    "p": {
+     "pill": "BÔNUS",
+     "bg": "purple"
+    },
+    "cap": "Ele é bom quando a compra *já* ia [acontecer.]"
+   },
+   {
+    "id": "s6",
+    "type": "no",
+    "p": {
+     "icon": "cart",
+     "pill": "SÓ PELO BÔNUS",
+     "bg": "red"
+    },
+    "cap": "O problema é comprar *só* pra ganhar o [cashback.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta *cashback* se você já caiu [nessa.]"
+   }
+  ]
+ },
+ {
+  "slug": "19_metas_de_janeiro",
+  "title": "Por que você desiste das metas em janeiro? #Shorts",
+  "caption": "Toda virada de ano, a mesma promessa: \"agora vou guardar dinheiro\" 🎯\n\nDatas como Ano Novo dão um empurrão real: pesquisadores chamaram isso de efeito recomeço (Dai, Milkman e Riis, 2014). O problema é que o empurrão passa, e metas grandes e vagas não resistem à rotina.\n\n✅ Troque \"vou economizar\" por \"vou guardar R$ 50 todo dia 5\"\n✅ Use cada começo de mês como um novo Ano Novo\n\n💬 Qual é a sua meta de dinheiro para 2027?\n\nSegue o @grana8bit 🎮\n\n#metas2027 #anonovo #habitosfinanceiros #educacaofinanceira #pixelart",
+  "caption_tiktok": "Toda virada de ano, a mesma promessa: \"agora vou guardar dinheiro\" 🎯\n\nDatas como Ano Novo dão um empurrão real: pesquisadores chamaram isso de efeito recomeço (Dai, Milkman e Riis, 2014). O problema é que o empurrão passa, e metas grandes e vagas não resistem à rotina.\n\n✅ Troque \"vou economizar\" por \"vou guardar R$ 50 todo dia 5\"\n✅ Use cada começo de mês como um novo Ano Novo\n\n💬 Qual é a sua meta de dinheiro para 2027?\n\nSegue o @grana8bit3 🎮\n\n#metas2027 #anonovo #habitosfinanceiros #educacaofinanceira #pixelart",
+  "tags": [
+   "metas de ano novo",
+   "efeito recomeço",
+   "hábitos financeiros",
+   "planejamento financeiro",
+   "educação financeira"
+  ],
+  "quando": "2026-12-27T07:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "sad",
+     "pose": "shrug",
+     "bg": "gray",
+     "props": [
+      "target"
+     ]
+    },
+    "cap": "Por que você *desiste* das metas em [janeiro?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "calendar",
+     "s": 3,
+     "pill": "ANO NOVO",
+     "pc": [
+      70,
+      140,
+      240
+     ],
+     "bg": "blue"
+    },
+    "cap": "A virada de ano dá um *empurrão* [real.]"
+   },
+   {
+    "id": "s3",
+    "type": "brain",
+    "p": {
+     "pill": "RECOMEÇO",
+     "bg": "purple"
+    },
+    "cap": "Pesquisadores chamaram isso de *efeito* [recomeço.]"
+   },
+   {
+    "id": "s4",
+    "type": "icon",
+    "p": {
+     "icon": "chartdown",
+     "s": 3,
+     "pill": "EMPURRÃO PASSA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "night"
+    },
+    "cap": "O problema: o empurrão passa e a rotina [volta.]"
+   },
+   {
+    "id": "s5",
+    "type": "vs",
+    "p": {
+     "left": {
+      "icon": "x",
+      "label": "VAGO"
+     },
+     "right": {
+      "icon": "target",
+      "label": "R$ 50 DIA 5"
+     },
+     "win": "right",
+     "bg": "teal"
+    },
+    "cap": "Troque *vou economizar* por cinquenta reais todo dia [cinco.]"
+   },
+   {
+    "id": "s6",
+    "type": "stack",
+    "p": {
+     "label": "12 RECOMEÇOS",
+     "bg": "green"
+    },
+    "cap": "E use cada começo de *mês* como um novo Ano [Novo.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* e comenta sua *meta* pra dois mil e vinte e [sete.]"
+   }
+  ]
+ },
+ {
+  "slug": "20_preco_dinamico_virada",
+  "title": "Por que a corrida de app fica mais cara na virada? #Shorts",
+  "caption": "Meia-noite do Ano Novo e a corrida custa o triplo? 🚗\n\nÉ o preço dinâmico: quando muita gente pede corrida ao mesmo tempo e há poucos motoristas, o app aumenta o preço. A ideia é atrair mais motoristas e reduzir a fila de pedidos.\nNa virada, quase todo mundo quer voltar na mesma hora.\n\n✅ Combine a volta antes (carona, horário alternativo)\n✅ Espere um pouco depois do pico\n✅ Compare apps e transporte público\n\n💬 Qual foi a corrida mais cara que você já pagou?\n\nSegue o @grana8bit 🎮\n\n#precodinamico #anonovo #reveillon #educacaofinanceira #pixelart",
+  "caption_tiktok": "Meia-noite do Ano Novo e a corrida custa o triplo? 🚗\n\nÉ o preço dinâmico: quando muita gente pede corrida ao mesmo tempo e há poucos motoristas, o app aumenta o preço. A ideia é atrair mais motoristas e reduzir a fila de pedidos.\nNa virada, quase todo mundo quer voltar na mesma hora.\n\n✅ Combine a volta antes (carona, horário alternativo)\n✅ Espere um pouco depois do pico\n✅ Compare apps e transporte público\n\n💬 Qual foi a corrida mais cara que você já pagou?\n\nSegue o @grana8bit3 🎮\n\n#precodinamico #anonovo #reveillon #educacaofinanceira #pixelart",
+  "tags": [
+   "preço dinâmico",
+   "ano novo",
+   "transporte por aplicativo",
+   "curiosidades",
+   "educação financeira"
+  ],
+  "quando": "2026-12-27T12:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "icon",
+    "p": {
+     "icon": "car",
+     "s": 4,
+     "pill": "VIRADA",
+     "pc": [
+      255,
+      230,
+      80
+     ],
+     "bg": "night"
+    },
+    "cap": "Por que a corrida de app fica mais *cara* na [virada?]"
+   },
+   {
+    "id": "s2",
+    "type": "icon",
+    "p": {
+     "icon": "people",
+     "s": 3,
+     "pill": "DEMANDA ALTA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "purple"
+    },
+    "cap": "É o *preço dinâmico*: muita gente pede ao mesmo [tempo.]"
+   },
+   {
+    "id": "s3",
+    "type": "bars",
+    "p": {
+     "items": [
+      [
+       "NORMAL",
+       100,
+       [
+        70,
+        140,
+        240
+       ]
+      ],
+      [
+       "VIRADA",
+       250,
+       [
+        255,
+        90,
+        90
+       ],
+       "PICO"
+      ]
+     ],
+     "bg": "blue"
+    },
+    "cap": "Com pouco motorista e muito pedido, o preço [sobe.]"
+   },
+   {
+    "id": "s4",
+    "type": "brain",
+    "p": {
+     "pill": "OFERTA E DEMANDA",
+     "bg": "purple"
+    },
+    "cap": "A ideia é atrair mais motoristas pras [ruas.]"
+   },
+   {
+    "id": "s5",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "sad",
+     "pose": "shrug",
+     "bg": "gray",
+     "props": [
+      "phone"
+     ]
+    },
+    "cap": "Na virada, quase todo mundo quer voltar na mesma [hora.]"
+   },
+   {
+    "id": "s6",
+    "type": "list",
+    "p": {
+     "items": [
+      [
+       "people",
+       "CARONA"
+      ],
+      [
+       "clock",
+       "ESPERE O PICO"
+      ],
+      [
+       "bank",
+       "COMPARE"
+      ]
+     ],
+     "bg": "teal"
+    },
+    "cap": "Combine a volta *antes* ou espere o pico [passar.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Segue o *Grana 8-Bit* e chega em dois mil e vinte e sete com [grana.]"
+   }
+  ]
+ },
+ {
+  "slug": "21_compre_agora_pague_depois",
+  "title": "Compre agora, pague depois: o lado que ninguém mostra #Shorts",
+  "caption": "\"Leve hoje e pague só no ano que vem\" 🗓️\n\nParcelar sem cartão, pagar depois, boleto parcelado… parece facilidade. Mas parcelas pequenas escondem o total, e várias parcelas ao mesmo tempo comem o salário de janeiro. Se atrasar, entram juros e multa.\n\n✅ Some todas as parcelas que você já tem antes de criar uma nova\n✅ Olhe o preço total e o CET, não só a parcela\n\n💬 Quantas parcelas você vai levar pra 2027?\n\nSegue o @grana8bit 🎮\n\n#parcelamento #dividas #orcamento #educacaofinanceira #pixelart",
+  "caption_tiktok": "\"Leve hoje e pague só no ano que vem\" 🗓️\n\nParcelar sem cartão, pagar depois, boleto parcelado… parece facilidade. Mas parcelas pequenas escondem o total, e várias parcelas ao mesmo tempo comem o salário de janeiro. Se atrasar, entram juros e multa.\n\n✅ Some todas as parcelas que você já tem antes de criar uma nova\n✅ Olhe o preço total e o CET, não só a parcela\n\n💬 Quantas parcelas você vai levar pra 2027?\n\nSegue o @grana8bit3 🎮\n\n#parcelamento #dividas #orcamento #educacaofinanceira #pixelart",
+  "tags": [
+   "compre agora pague depois",
+   "parcelamento",
+   "dívidas",
+   "orçamento",
+   "educação financeira"
+  ],
+  "quando": "2026-12-27T20:30:00-03:00",
+  "scenes": [
+   {
+    "id": "s1",
+    "type": "big",
+    "p": {
+     "text": "PAGUE",
+     "sub": "DEPOIS",
+     "bg": "purple",
+     "color": [
+      255,
+      230,
+      80
+     ]
+    },
+    "cap": "Compre agora, pague *depois*: o lado que ninguém [mostra.]"
+   },
+   {
+    "id": "s2",
+    "type": "char",
+    "p": {
+     "g": "m",
+     "mood": "happy",
+     "pose": "wave",
+     "bg": "sky",
+     "props": [
+      "bag"
+     ]
+    },
+    "cap": "Parece *facilidade*: leve hoje, pague só ano que [vem.]"
+   },
+   {
+    "id": "s3",
+    "type": "icon",
+    "p": {
+     "icon": "tag",
+     "s": 3,
+     "pill": "PARCELINHA",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "orange"
+    },
+    "cap": "Mas parcelas *pequenas* escondem o valor [total.]"
+   },
+   {
+    "id": "s4",
+    "type": "stack",
+    "p": {
+     "label": "PARCELAS EMPILHADAS",
+     "bg": "night"
+    },
+    "cap": "E várias parcelas juntas comem o salário de [janeiro.]"
+   },
+   {
+    "id": "s5",
+    "type": "icon",
+    "p": {
+     "icon": "fire",
+     "s": 3,
+     "pill": "ATRASOU",
+     "pc": [
+      255,
+      90,
+      90
+     ],
+     "bg": "red"
+    },
+    "cap": "Se atrasar, entram *juros* e [multa.]"
+   },
+   {
+    "id": "s6",
+    "type": "char",
+    "p": {
+     "g": "f",
+     "mood": "n",
+     "pose": "point",
+     "bg": "green",
+     "props": [
+      "calendar"
+     ]
+    },
+    "cap": "Antes de criar uma nova, *some* as parcelas que você já [tem.]"
+   },
+   {
+    "id": "cta",
+    "type": "cta",
+    "p": {},
+    "cap": "Comenta quantas *parcelas* você leva pra dois mil e vinte e [sete.]"
+   }
+  ]
+ }
+]
