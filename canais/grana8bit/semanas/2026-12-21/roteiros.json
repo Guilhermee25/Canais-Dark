@@ -1546,7 +1546,7 @@
     "p": {
      "items": [
       [
-       "TAXA ANTES",
+       "ANTES",
        100,
        [
         70,
@@ -1555,7 +1555,7 @@
        ]
       ],
       [
-       "TAXA NO FIM",
+       "NO FIM",
        120,
        [
         255,
@@ -1633,7 +1633,7 @@
     "id": "s2",
     "type": "icon",
     "p": {
-     "icon": "bill",
+     "icon": "wallet",
      "s": 3,
      "pill": "PASSO 1",
      "pc": [
@@ -1641,8 +1641,7 @@
       190,
       110
      ],
-     "bg": "green",
-     "n": 3
+     "bg": "green"
     },
     "cap": "*Passo um*: separe o dinheiro do mês em [envelopes.]"
    },
